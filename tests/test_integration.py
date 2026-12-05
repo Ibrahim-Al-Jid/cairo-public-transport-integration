@@ -40,4 +40,4 @@ def test_integration_trace_and_interchanges():
     bus = tables["lines"].set_index("line_id").loc["bus:ref:990"]
     assert bus.station_count == 0 and bus.coverage_status == "insufficient_source_links"
     assert not pd.read_csv(OUTPUT / "station_line_evidence.csv").empty
-    assert (REPORTS / "station_match_review.csv").read_bytes().startswith(b"\xef\xbb\xbf")
+    assert (REPORTS / "integration/station_match_review_phase1.csv").read_bytes().startswith(b"\xef\xbb\xbf")

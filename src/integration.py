@@ -539,7 +539,11 @@ def run():
     OUTPUT.mkdir(parents=True, exist_ok=True)
     for name, frame in tables.items():
         frame.to_csv(OUTPUT / f"{name}.csv", index=False, encoding=CSV_ENCODING)
-    candidates.to_csv(REPORTS / "station_match_review.csv", index=False, encoding=CSV_ENCODING, float_format="%.9f")
+    # Phase 1's match review is kept next to the integration outputs; the path
+    # reports/station_match_review.csv belongs to the Phase 4 cleaning phase.
+    (REPORTS / "integration").mkdir(parents=True, exist_ok=True)
+    candidates.to_csv(REPORTS / "integration/station_match_review_phase1.csv", index=False,
+                      encoding=CSV_ENCODING, float_format="%.9f")
     source_counts.to_csv(REPORTS / "integration_source_counts.csv", index=False, encoding=CSV_ENCODING)
     pair_counts.to_csv(REPORTS / "integration_pair_counts.csv", index=False, encoding=CSV_ENCODING)
     checks.to_csv(REPORTS / "integration_checks.csv", index=False, encoding=CSV_ENCODING)

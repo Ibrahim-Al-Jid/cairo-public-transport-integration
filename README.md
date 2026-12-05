@@ -5,7 +5,24 @@
 
 Open [Cairo Transport Integration.ipynb](notebooks/Cairo_Transport_Integration.ipynb) in Jupyter from the project folder or the notebooks folder. The notebook covers the source files, matching rules, reviewed decisions, merge counts, station-line relationships and source tracing.
 
-Run the same integration from the project root with `python -m src.integration`. It reads frozen Phase 1 inputs and verifies the three raw SHA-256 hashes. CSV outputs are in `data/interim/integration/`. The [integration report](reports/integration_report.md) and the [station match review](reports/station_match_review.csv) document the decisions. See [source-level preparation](#question) below for the original collection and processing commands.
+Run the same integration from the project root with `python -m src.integration`. It reads frozen Phase 1 inputs and verifies the three raw SHA-256 hashes. CSV outputs are in `data/interim/integration/`. The [integration report](reports/integration_report.md) and the [Phase 1 station match review](reports/integration/station_match_review_phase1.csv) document the decisions. (The path `reports/station_match_review.csv` now holds the Phase 4 review; the Phase 1 file was moved here unchanged so both stay readable.) See [source-level preparation](#question) below for the original collection and processing commands.
+
+## Phase 4: cleaning, deduplication and fuzzy matching
+
+Person 4's phase cleans and standardises the three handoffs, reviews duplicates and
+matches stations across GeoNames, OpenStreetMap and Wikipedia. Run it from the project
+root:
+
+```text
+python -m pip install -r requirements.txt
+python -m src.cleaning_pipeline
+```
+
+The [cleaning report](reports/cleaning_report.md) explains every decision, the
+[missing value policy](reports/missing_value_policy.md) covers missing data, and the
+[station match review](reports/station_match_review.csv) lists every candidate pair
+with its status. Outputs are in `data/interim/cleaning/` and `data/rejected/`. The
+phase stops before the final integration, the visualisations and the publishing.
 
 ## Question
 
@@ -60,5 +77,7 @@ The sources describe different units, time periods and coverage. The saved OSM q
 - Farah owns `src/geonames` and `reports/geonames`.
 - Afnan owns `src/osm`, the OSM notebook and `reports/osm`.
 - Ahmed owns `src/wikipedia`, the Wikipedia tests and `reports/wikipedia`.
+- Ibrahim owns `src/integration.py` and the Phase 4 modules `src/cleaning.py`,
+  `src/matching.py`, `src/cleaning_reports.py` and `src/cleaning_pipeline.py`.
 
 [Shared conventions](CONVENTIONS.md) · [Verified source statistics](reports/data_quality_report.md)
