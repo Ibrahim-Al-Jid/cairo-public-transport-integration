@@ -54,3 +54,29 @@ integration:
   ambiguity_margin: 0.06
   osm_group_radius_m: 120
   osm_shared_id_radius_m: 160
+
+# Person 4: cleaning, deduplication and fuzzy matching.
+# Every threshold below is read by src/cleaning.py and src/matching.py; none of
+# them is hardcoded in the code.
+cleaning:
+  # A provisional OSM group stays one station only while its members are no
+  # further apart than this and agree on one normalised name.
+  osm_group_max_radius_m: 300
+  # Names at or above this similarity are treated as the same name cluster.
+  name_similarity_min: 0.80
+
+matching:
+  # Acceptance limit from the project brief: a match must be strictly closer
+  # than 300 m. A pair at exactly 300 m is not accepted.
+  max_distance_m: 300
+  # Pairs are recorded for review out to this radius; beyond it they are not
+  # candidates at all.
+  candidate_radius_m: 450
+  # Below this name similarity a pair is never a candidate, however close it is.
+  name_similarity_min: 0.80
+  # Exact normalised names are accepted anywhere inside the 300 m window.
+  exact_name_similarity: 1.0
+  # Fuzzy names need this similarity and this distance to be accepted
+  # automatically; everything else goes to the manual review queue.
+  auto_accept_name_similarity: 0.95
+  auto_accept_max_distance_m: 150
