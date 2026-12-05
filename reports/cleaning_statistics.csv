@@ -1,0 +1,82 @@
+﻿source,column,rows_before,missing_before,pct_missing_before,rows_after,missing_after,pct_missing_after,note
+GeoNames,source,69,0,0.0,69,0,0.0,
+GeoNames,source_record_id,69,0,0.0,69,0,0.0,
+GeoNames,match_entity_id,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,record_status,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,name_ar,69,22,31.88,69,22,31.88,
+GeoNames,name_en,69,0,0.0,69,0,0.0,
+GeoNames,match_name_ar,69,,,69,22,31.88,"derived column, no source equivalent"
+GeoNames,match_name_en,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,match_name_ar_source,69,,,69,22,31.88,"derived column, no source equivalent"
+GeoNames,match_name_en_source,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,alias_names_ar,69,,,69,22,31.88,"derived column, no source equivalent"
+GeoNames,alias_names_en,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,name_ar_normalized,69,22,31.88,69,22,31.88,
+GeoNames,name_en_normalized,69,0,0.0,69,0,0.0,
+GeoNames,line,69,69,100.0,69,69,100.0,
+GeoNames,lat,69,0,0.0,69,0,0.0,
+GeoNames,lon,69,0,0.0,69,0,0.0,
+GeoNames,match_key,69,69,100.0,69,69,100.0,
+GeoNames,review_flag,69,0,0.0,69,0,0.0,
+GeoNames,station_type,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,transport_mode,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,in_bbox,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,has_coordinates,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,missing_fields,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,missing_field_count,69,,,69,0,0.0,"derived column, no source equivalent"
+GeoNames,canonical_record_id,69,,,69,69,100.0,"derived column, no source equivalent"
+GeoNames,source_detail,69,,,69,0,0.0,"derived column, no source equivalent"
+OSM,source,4075,0,0.0,4075,0,0.0,
+OSM,source_record_id,4075,0,0.0,4075,0,0.0,
+OSM,match_entity_id,4075,,,4075,0,0.0,"derived column, no source equivalent"
+OSM,record_status,4075,,,4075,0,0.0,"derived column, no source equivalent"
+OSM,name_ar,4075,3429,84.15,4075,3429,84.15,
+OSM,name_en,4075,422,10.36,4075,422,10.36,
+OSM,match_name_ar,4075,,,4075,3429,84.15,"derived column, no source equivalent"
+OSM,match_name_en,4075,,,4075,421,10.33,"derived column, no source equivalent"
+OSM,match_name_ar_source,4075,,,4075,3429,84.15,"derived column, no source equivalent"
+OSM,match_name_en_source,4075,,,4075,421,10.33,"derived column, no source equivalent"
+OSM,alias_names_ar,4075,,,4075,3429,84.15,"derived column, no source equivalent"
+OSM,alias_names_en,4075,,,4075,420,10.31,"derived column, no source equivalent"
+OSM,name_ar_normalized,4075,3429,84.15,4075,3429,84.15,
+OSM,name_en_normalized,4075,422,10.36,4075,421,10.33,
+OSM,line,4075,3842,94.28,4075,3842,94.28,
+OSM,lat,4075,0,0.0,4075,0,0.0,
+OSM,lon,4075,0,0.0,4075,0,0.0,
+OSM,match_key,4075,3859,94.7,4075,3859,94.7,
+OSM,review_flag,4075,228,5.6,4075,228,5.6,
+OSM,station_type,4075,0,0.0,4075,0,0.0,
+OSM,transport_mode,4075,,,4075,0,0.0,"derived column, no source equivalent"
+OSM,in_bbox,4075,,,4075,0,0.0,"derived column, no source equivalent"
+OSM,has_coordinates,4075,,,4075,0,0.0,"derived column, no source equivalent"
+OSM,missing_fields,4075,,,4075,213,5.23,"derived column, no source equivalent"
+OSM,missing_field_count,4075,,,4075,0,0.0,"derived column, no source equivalent"
+OSM,canonical_record_id,4075,,,4075,2427,59.56,"derived column, no source equivalent"
+OSM,source_detail,4075,,,4075,0,0.0,"derived column, no source equivalent"
+Wikipedia,source,89,0,0.0,89,0,0.0,
+Wikipedia,source_record_id,89,0,0.0,89,0,0.0,
+Wikipedia,match_entity_id,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,record_status,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,name_ar,89,0,0.0,89,0,0.0,
+Wikipedia,name_en,89,0,0.0,89,0,0.0,
+Wikipedia,match_name_ar,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,match_name_en,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,match_name_ar_source,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,match_name_en_source,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,alias_names_ar,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,alias_names_en,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,name_ar_normalized,89,0,0.0,89,0,0.0,
+Wikipedia,name_en_normalized,89,0,0.0,89,0,0.0,
+Wikipedia,line,89,0,0.0,89,0,0.0,
+Wikipedia,lat,89,0,0.0,89,0,0.0,
+Wikipedia,lon,89,0,0.0,89,0,0.0,
+Wikipedia,match_key,89,0,0.0,89,0,0.0,
+Wikipedia,review_flag,89,89,100.0,89,89,100.0,
+Wikipedia,station_type,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,transport_mode,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,in_bbox,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,has_coordinates,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,missing_fields,89,,,89,89,100.0,"derived column, no source equivalent"
+Wikipedia,missing_field_count,89,,,89,0,0.0,"derived column, no source equivalent"
+Wikipedia,canonical_record_id,89,,,89,84,94.38,"derived column, no source equivalent"
+Wikipedia,source_detail,89,,,89,0,0.0,"derived column, no source equivalent"
