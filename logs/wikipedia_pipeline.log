@@ -1,0 +1,31 @@
+2026-12-04 22:35:16,248 UTC | INFO | ============================================================
+2026-12-04 22:35:16,248 UTC | INFO | WIKIPEDIA DATA WRANGLING PIPELINE
+2026-12-04 22:35:16,248 UTC | INFO | Project: Cairo Public Transport Stations and Lines
+2026-12-04 22:35:16,248 UTC | INFO | Mode: offline
+2026-12-04 22:35:16,249 UTC | INFO | Starting: Source Collection or Cache Verification
+2026-12-04 22:35:16,262 UTC | INFO | Completed: Source Collection or Cache Verification | 0.01 seconds
+2026-12-04 22:35:16,269 UTC | INFO | Raw HTML integrity: PASSED
+2026-12-04 22:35:16,270 UTC | INFO | Starting: Data Extraction
+2026-12-04 22:35:16,521 UTC | INFO | Completed: Data Extraction | 0.25 seconds
+2026-12-04 22:35:16,521 UTC | INFO | Starting: Initial Cleaning
+2026-12-04 22:35:16,630 UTC | INFO | Completed: Initial Cleaning | 0.11 seconds
+2026-12-04 22:35:16,630 UTC | INFO | Starting: Data Profiling
+2026-12-04 22:35:16,893 UTC | INFO | Completed: Data Profiling | 0.26 seconds
+2026-12-04 22:35:16,893 UTC | INFO | Starting: Source Documentation
+2026-12-04 22:35:17,149 UTC | INFO | Completed: Source Documentation | 0.26 seconds
+2026-12-04 22:35:17,150 UTC | INFO | Starting: Advanced Validation
+2026-12-04 22:35:17,578 UTC | INFO | Completed: Advanced Validation | 0.43 seconds
+2026-12-04 22:35:17,578 UTC | INFO | Starting: Data Dictionary
+2026-12-04 22:35:17,581 UTC | INFO | Completed: Data Dictionary | 0.00 seconds
+2026-12-04 22:35:17,591 UTC | INFO | Raw HTML integrity: PASSED
+2026-12-04 22:35:17,594 UTC | INFO | ============================================================
+2026-12-04 22:35:17,596 UTC | INFO | PIPELINE COMPLETED SUCCESSFULLY
+2026-12-04 22:35:17,596 UTC | INFO | Execution time: 1.35 seconds
+2026-12-04 22:35:17,596 UTC | INFO | Records: 89
+2026-12-04 22:35:17,596 UTC | INFO | Columns: 18
+2026-12-04 22:35:17,596 UTC | INFO | Unique station keys: 84
+2026-12-04 22:35:17,596 UTC | INFO | Shared stations: 5
+2026-12-04 22:35:17,596 UTC | INFO | Validation checks: 21/21
+2026-12-04 22:35:17,596 UTC | INFO | Raw data preserved: YES
+2026-12-04 22:35:17,597 UTC | INFO | Validation: PASSED
+2026-12-04 22:35:17,597 UTC | INFO | Dataset ready for integration.

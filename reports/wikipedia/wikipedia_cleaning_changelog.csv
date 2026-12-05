@@ -1,0 +1,402 @@
+﻿source_row_id,column,rule,before,after
+WIKI-T1-R015,station_name_en,Remove reference markers and extra whitespace,Mar Girgis[a],Mar Girgis
+WIKI-T1-R022,station_name_en,Remove reference markers and extra whitespace,Al-Shohadaa[b],Al-Shohadaa
+WIKI-T2-R003,station_name_en,Remove reference markers and extra whitespace,Omm El-Masryeen[c],Omm El-Masryeen
+WIKI-T2-R013,station_name_en,Remove reference markers and extra whitespace,Al-Shohadaa[b],Al-Shohadaa
+WIKI-T1-R001,station_name_en_normalized,"Normalize English spelling, case and punctuation",Helwan,helwan
+WIKI-T1-R001,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°50′56″N 31°20′3″E,"29.84888889, 31.33416667"
+WIKI-T1-R001,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R001,station_key,Generate station identifier from names and coordinates,,WIKI-ST-28c19cd8be3ed3aa
+WIKI-T1-R002,station_name_en_normalized,"Normalize English spelling, case and punctuation",Ain Helwan,ain helwan
+WIKI-T1-R002,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°51′46″N 31°19′30″E,"29.86277778, 31.325"
+WIKI-T1-R002,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R002,station_key,Generate station identifier from names and coordinates,,WIKI-ST-c11981ab9394d852
+WIKI-T1-R003,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,جامعة العاصمة,جامعه العاصمه
+WIKI-T1-R003,station_name_en_normalized,"Normalize English spelling, case and punctuation",Capital University metro station,capital university
+WIKI-T1-R003,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°52′8″N 31°19′13″E,"29.86888889, 31.32027778"
+WIKI-T1-R003,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2002,2002 (year)
+WIKI-T1-R003,station_key,Generate station identifier from names and coordinates,,WIKI-ST-8c74aeefe62fffec
+WIKI-T1-R004,station_name_en_normalized,"Normalize English spelling, case and punctuation",Wadi Hof,wadi hof
+WIKI-T1-R004,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°52′46″N 31°18′48″E,"29.87944444, 31.31333333"
+WIKI-T1-R004,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1995,1995 (year)
+WIKI-T1-R004,station_key,Generate station identifier from names and coordinates,,WIKI-ST-a9beccac30471a7f
+WIKI-T1-R005,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,حدائق حلوان,حدايق حلوان
+WIKI-T1-R005,station_name_en_normalized,"Normalize English spelling, case and punctuation",Hadayek Helwan,hadayek helwan
+WIKI-T1-R005,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°53′50″N 31°18′15″E,"29.89722222, 31.30416667"
+WIKI-T1-R005,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1997,1997 (year)
+WIKI-T1-R005,station_key,Generate station identifier from names and coordinates,,WIKI-ST-f28cf5b184280247
+WIKI-T1-R006,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,المعصرة,المعصره
+WIKI-T1-R006,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Maasara,al maasara
+WIKI-T1-R006,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°54′22″N 31°17′59″E,"29.90611111, 31.29972222"
+WIKI-T1-R006,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,26 Sep 1987,1987-09-26 (day)
+WIKI-T1-R006,station_key,Generate station identifier from names and coordinates,,WIKI-ST-536fd1da0d3503e7
+WIKI-T1-R007,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,طرة الأسمنت,طره الاسمنت
+WIKI-T1-R007,station_name_en_normalized,"Normalize English spelling, case and punctuation",Tora El-Asmant,tora al asmant
+WIKI-T1-R007,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°55′33″N 31°17′16″E,"29.92583333, 31.28777778"
+WIKI-T1-R007,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R007,station_key,Generate station identifier from names and coordinates,,WIKI-ST-b4db8c1148601a82
+WIKI-T1-R008,station_name_en_normalized,"Normalize English spelling, case and punctuation",Kozzika,kozzika
+WIKI-T1-R008,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°56′10″N 31°16′54″E,"29.93611111, 31.28166667"
+WIKI-T1-R008,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1993,1993 (year)
+WIKI-T1-R008,station_key,Generate station identifier from names and coordinates,,WIKI-ST-2edd9b885a55f684
+WIKI-T1-R009,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,طرة البلد,طره البلد
+WIKI-T1-R009,station_name_en_normalized,"Normalize English spelling, case and punctuation",Tora El-Balad,tora al balad
+WIKI-T1-R009,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°56′47″N 31°16′25″E,"29.94638889, 31.27361111"
+WIKI-T1-R009,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R009,station_key,Generate station identifier from names and coordinates,,WIKI-ST-c6935c7a1911c3bc
+WIKI-T1-R010,station_name_en_normalized,"Normalize English spelling, case and punctuation",Sakanat El-Maadi,sakanat al maadi
+WIKI-T1-R010,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°57′10″N 31°15′48″E,"29.95277778, 31.26333333"
+WIKI-T1-R010,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1992,1992 (year)
+WIKI-T1-R010,station_key,Generate station identifier from names and coordinates,,WIKI-ST-5f8895491723948b
+WIKI-T1-R011,station_name_en_normalized,"Normalize English spelling, case and punctuation",Maadi,maadi
+WIKI-T1-R011,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°57′35″N 31°15′29″E,"29.95972222, 31.25805556"
+WIKI-T1-R011,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1995,1995 (year)
+WIKI-T1-R011,station_key,Generate station identifier from names and coordinates,,WIKI-ST-d9b70f63764b9b80
+WIKI-T1-R012,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,حدائق المعادي,حدايق المعادي
+WIKI-T1-R012,station_name_en_normalized,"Normalize English spelling, case and punctuation",Hadayek El-Maadi,hadayek al maadi
+WIKI-T1-R012,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°58′12″N 31°15′2″E,"29.97, 31.25055556"
+WIKI-T1-R012,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1992,1992 (year)
+WIKI-T1-R012,station_key,Generate station identifier from names and coordinates,,WIKI-ST-a63cbd2df68c5bf5
+WIKI-T1-R013,station_name_en_normalized,"Normalize English spelling, case and punctuation",Dar El-Salam,dar al salam
+WIKI-T1-R013,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°58′55″N 31°14′32″E,"29.98194444, 31.24222222"
+WIKI-T1-R013,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1988,1988 (year)
+WIKI-T1-R013,station_key,Generate station identifier from names and coordinates,,WIKI-ST-be0b14b00b84dadb
+WIKI-T1-R014,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Zahraa',al zahraa
+WIKI-T1-R014,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°59′43″N 31°13′54″E,"29.99527778, 31.23166667"
+WIKI-T1-R014,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1997,1997 (year)
+WIKI-T1-R014,station_key,Generate station identifier from names and coordinates,,WIKI-ST-62ad046b6e797cfc
+WIKI-T1-R015,station_name_en_normalized,"Normalize English spelling, case and punctuation",Mar Girgis,mar girgis
+WIKI-T1-R015,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°0′21″N 31°13′46″E,"30.00583333, 31.22944444"
+WIKI-T1-R015,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1992,1992 (year)
+WIKI-T1-R015,station_key,Generate station identifier from names and coordinates,,WIKI-ST-f63d3fb386b6b7cd
+WIKI-T1-R016,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Malek El-Saleh,al malek al saleh
+WIKI-T1-R016,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°1′1″N 31°13′51″E,"30.01694444, 31.23083333"
+WIKI-T1-R016,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1995,1995 (year)
+WIKI-T1-R016,station_key,Generate station identifier from names and coordinates,,WIKI-ST-997a45e7207a7ffe
+WIKI-T1-R017,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,السيدة زينب,السيده زينب
+WIKI-T1-R017,station_name_en_normalized,"Normalize English spelling, case and punctuation",Al-Sayeda Zeinab,al sayeda zeinab
+WIKI-T1-R017,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°1′45″N 31°14′7″E,"30.02916667, 31.23527778"
+WIKI-T1-R017,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R017,station_key,Generate station identifier from names and coordinates,,WIKI-ST-b44c563e7c01e8f5
+WIKI-T1-R018,station_name_en_normalized,"Normalize English spelling, case and punctuation",Saad Zaghloul,saad zaghloul
+WIKI-T1-R018,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′12″N 31°14′17″E,"30.03666667, 31.23805556"
+WIKI-T1-R018,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R018,station_key,Generate station identifier from names and coordinates,,WIKI-ST-1da835dbaac2df88
+WIKI-T1-R019,station_name_en_normalized,"Normalize English spelling, case and punctuation",Sadat,sadat
+WIKI-T1-R019,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′40″N 31°14′8″E,"30.04444444, 31.23555556"
+WIKI-T1-R019,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,26 Sep 1987,1987-09-26 (day)
+WIKI-T1-R019,station_key,Generate station identifier from names and coordinates,,WIKI-ST-a323369e334df400
+WIKI-T1-R020,station_name_en_normalized,"Normalize English spelling, case and punctuation",Nasser,nasser
+WIKI-T1-R020,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′13″N 31°14′20″E,"30.05361111, 31.23888889"
+WIKI-T1-R020,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R020,station_key,Generate station identifier from names and coordinates,,WIKI-ST-8ff98e676e0f5769
+WIKI-T1-R021,station_name_en_normalized,"Normalize English spelling, case and punctuation",Orabi,orabi
+WIKI-T1-R021,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′27″N 31°14′33″E,"30.0575, 31.2425"
+WIKI-T1-R021,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T1-R021,station_key,Generate station identifier from names and coordinates,,WIKI-ST-b85fef703f343103
+WIKI-T1-R022,station_name_en_normalized,"Normalize English spelling, case and punctuation",Al-Shohadaa,al shohadaa
+WIKI-T1-R022,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′43″N 31°14′46″E,"30.06194444, 31.24611111"
+WIKI-T1-R022,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,26 Sep 1987,1987-09-26 (day)
+WIKI-T1-R022,station_key,Generate station identifier from names and coordinates,,WIKI-ST-4f982a2e2068994e
+WIKI-T1-R023,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,غمرة,غمره
+WIKI-T1-R023,station_name_en_normalized,"Normalize English spelling, case and punctuation",Ghamra,ghamra
+WIKI-T1-R023,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′8″N 31°15′53″E,"30.06888889, 31.26472222"
+WIKI-T1-R023,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R023,station_key,Generate station identifier from names and coordinates,,WIKI-ST-e32b32ac0766b0a6
+WIKI-T1-R024,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Demerdash,al demerdash
+WIKI-T1-R024,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′38″N 31°16′40″E,"30.07722222, 31.27777778"
+WIKI-T1-R024,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,Apr 1989,1989-04 (month)
+WIKI-T1-R024,station_key,Generate station identifier from names and coordinates,,WIKI-ST-2a7ac8e399c6e37e
+WIKI-T1-R025,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,منشية الصدر,منشيه الصدر
+WIKI-T1-R025,station_name_en_normalized,"Normalize English spelling, case and punctuation",Manshiet El-Sadr,manshiet al sadr
+WIKI-T1-R025,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′56″N 31°17′16″E,"30.08222222, 31.28777778"
+WIKI-T1-R025,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R025,station_key,Generate station identifier from names and coordinates,,WIKI-ST-e815a28b3bc1f0b8
+WIKI-T1-R026,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,كوبري القبة,كوبري القبه
+WIKI-T1-R026,station_name_en_normalized,"Normalize English spelling, case and punctuation",Kobri El-Qobba,kobri al qobba
+WIKI-T1-R026,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′13″N 31°17′38″E,"30.08694444, 31.29388889"
+WIKI-T1-R026,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R026,station_key,Generate station identifier from names and coordinates,,WIKI-ST-13520393f4a0129b
+WIKI-T1-R027,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,حمامات القبة,حمامات القبه
+WIKI-T1-R027,station_name_en_normalized,"Normalize English spelling, case and punctuation",Hammamat El-Qobba,hammamat al qobba
+WIKI-T1-R027,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′25″N 31°17′53″E,"30.09027778, 31.29805556"
+WIKI-T1-R027,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R027,station_key,Generate station identifier from names and coordinates,,WIKI-ST-8175c4f63a5460d7
+WIKI-T1-R028,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,ساراي القبة,ساراي القبه
+WIKI-T1-R028,station_name_en_normalized,"Normalize English spelling, case and punctuation",Saray El-Qobba,saray al qobba
+WIKI-T1-R028,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′53″N 31°18′17″E,"30.09805556, 31.30472222"
+WIKI-T1-R028,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R028,station_key,Generate station identifier from names and coordinates,,WIKI-ST-5e3ec6586ec7d101
+WIKI-T1-R029,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,حدائق الزيتون,حدايق الزيتون
+WIKI-T1-R029,station_name_en_normalized,"Normalize English spelling, case and punctuation",Hadayeq El-Zaitoun,hadayeq al zaitoun
+WIKI-T1-R029,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°6′19″N 31°18′36″E,"30.10527778, 31.31"
+WIKI-T1-R029,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R029,station_key,Generate station identifier from names and coordinates,,WIKI-ST-6a5c6b4de9cde38c
+WIKI-T1-R030,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,حلمية الزيتون,حلميه الزيتون
+WIKI-T1-R030,station_name_en_normalized,"Normalize English spelling, case and punctuation",Helmeyet El-Zaitoun,helmeyet al zaitoun
+WIKI-T1-R030,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°6′52″N 31°18′50″E,"30.11444444, 31.31388889"
+WIKI-T1-R030,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R030,station_key,Generate station identifier from names and coordinates,,WIKI-ST-8d03eca9a028fbb8
+WIKI-T1-R031,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,المطرية,المطريه
+WIKI-T1-R031,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Matareyya,al matareyya
+WIKI-T1-R031,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°7′17″N 31°18′50″E,"30.12138889, 31.31388889"
+WIKI-T1-R031,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R031,station_key,Generate station identifier from names and coordinates,,WIKI-ST-74292f971df44938
+WIKI-T1-R032,station_name_en_normalized,"Normalize English spelling, case and punctuation",Ain Shams,ain shams
+WIKI-T1-R032,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°7′52″N 31°19′9″E,"30.13111111, 31.31916667"
+WIKI-T1-R032,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R032,station_key,Generate station identifier from names and coordinates,,WIKI-ST-066a734a1ef4cf6e
+WIKI-T1-R033,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,عزبة النخل,عزبه النخل
+WIKI-T1-R033,station_name_en_normalized,"Normalize English spelling, case and punctuation",Ezbet El-Nakhl,ezbet al nakhl
+WIKI-T1-R033,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°8′21″N 31°19′28″E,"30.13916667, 31.32444444"
+WIKI-T1-R033,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1989,1989 (year)
+WIKI-T1-R033,station_key,Generate station identifier from names and coordinates,,WIKI-ST-acdbdd66665cdf2b
+WIKI-T1-R034,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Marg,al marg
+WIKI-T1-R034,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°9′8″N 31°20′8″E,"30.15222222, 31.33555556"
+WIKI-T1-R034,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,5 Apr 1989,1989-04-05 (day)
+WIKI-T1-R034,station_key,Generate station identifier from names and coordinates,,WIKI-ST-e06672214a9d90fa
+WIKI-T1-R035,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,المرج الجديدة,المرج الجديده
+WIKI-T1-R035,station_name_en_normalized,"Normalize English spelling, case and punctuation",New El-Marg,new al marg
+WIKI-T1-R035,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°9′48″N 31°20′18″E,"30.16333333, 31.33833333"
+WIKI-T1-R035,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1999,1999 (year)
+WIKI-T1-R035,station_key,Generate station identifier from names and coordinates,,WIKI-ST-bcdd345a5424c1ef
+WIKI-T2-R001,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Mounib,al mounib
+WIKI-T2-R001,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°58′53″N 31°12′43″E,"29.98138889, 31.21194444"
+WIKI-T2-R001,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,17 Jan 2005,2005-01-17 (day)
+WIKI-T2-R001,station_key,Generate station identifier from names and coordinates,,WIKI-ST-0eff7408d023472d
+WIKI-T2-R002,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,ساقية مكي,ساقيه مكي
+WIKI-T2-R002,station_name_en_normalized,"Normalize English spelling, case and punctuation",Sakiat Mekky,sakiat mekky
+WIKI-T2-R002,"latitude,longitude",Convert DMS coordinates to decimal degrees,29°59′44″N 31°12′31″E,"29.99555556, 31.20861111"
+WIKI-T2-R002,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,17 Jan 2005,2005-01-17 (day)
+WIKI-T2-R002,station_key,Generate station identifier from names and coordinates,,WIKI-ST-6208b78580bb5522
+WIKI-T2-R003,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,أم المصريين,ام المصريين
+WIKI-T2-R003,station_name_en_normalized,"Normalize English spelling, case and punctuation",Omm El-Masryeen,omm al masryeen
+WIKI-T2-R003,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°0′19″N 31°12′29″E,"30.00527778, 31.20805556"
+WIKI-T2-R003,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,8 Oct 2000,2000-10-08 (day)
+WIKI-T2-R003,station_key,Generate station identifier from names and coordinates,,WIKI-ST-accb7491cba64765
+WIKI-T2-R004,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,الجيزة,الجيزه
+WIKI-T2-R004,station_name_en_normalized,"Normalize English spelling, case and punctuation",Giza station,giza
+WIKI-T2-R004,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°0′38″N 31°12′25″E,"30.01055556, 31.20694444"
+WIKI-T2-R004,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,8 Oct 2000,2000-10-08 (day)
+WIKI-T2-R004,station_key,Generate station identifier from names and coordinates,,WIKI-ST-e78dc6f274fed3de
+WIKI-T2-R005,station_name_en_normalized,"Normalize English spelling, case and punctuation",Faisal,faisal
+WIKI-T2-R005,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°1′2″N 31°12′14″E,"30.01722222, 31.20388889"
+WIKI-T2-R005,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,8 Oct 2000,2000-10-08 (day)
+WIKI-T2-R005,station_key,Generate station identifier from names and coordinates,,WIKI-ST-52a54b32161fe8ab
+WIKI-T2-R006,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,جامعة القاهرة,جامعه القاهره
+WIKI-T2-R006,station_name_en_normalized,"Normalize English spelling, case and punctuation",Cairo University,cairo university
+WIKI-T2-R006,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°1′34″N 31°12′4″E,"30.02611111, 31.20111111"
+WIKI-T2-R006,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,19 Apr 1999,1999-04-19 (day)
+WIKI-T2-R006,station_key,Generate station identifier from names and coordinates,,WIKI-ST-4d4cb8ac91139f9b
+WIKI-T2-R007,station_name_en_normalized,"Normalize English spelling, case and punctuation",El Bohoth,al bohoth
+WIKI-T2-R007,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′9″N 31°12′1″E,"30.03583333, 31.20027778"
+WIKI-T2-R007,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,19 Apr 1999,1999-04-19 (day)
+WIKI-T2-R007,station_key,Generate station identifier from names and coordinates,,WIKI-ST-73405b7607b4d168
+WIKI-T2-R008,station_name_en_normalized,"Normalize English spelling, case and punctuation",Dokki,dokki
+WIKI-T2-R008,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′18″N 31°12′43″E,"30.03833333, 31.21194444"
+WIKI-T2-R008,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,19 Apr 1999,1999-04-19 (day)
+WIKI-T2-R008,station_key,Generate station identifier from names and coordinates,,WIKI-ST-43fce54c3eb2663e
+WIKI-T2-R009,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,الأوبرا,الاوبرا
+WIKI-T2-R009,station_name_en_normalized,"Normalize English spelling, case and punctuation",Opera,opera
+WIKI-T2-R009,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′31″N 31°13′31″E,"30.04194444, 31.22527778"
+WIKI-T2-R009,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,19 Apr 1999,1999-04-19 (day)
+WIKI-T2-R009,station_key,Generate station identifier from names and coordinates,,WIKI-ST-25598d54f0c62d97
+WIKI-T2-R010,station_name_en_normalized,"Normalize English spelling, case and punctuation",Sadat,sadat
+WIKI-T2-R010,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′40″N 31°14′8″E,"30.04444444, 31.23555556"
+WIKI-T2-R010,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,26 Sep 1987,1987-09-26 (day)
+WIKI-T2-R010,station_key,Generate station identifier from names and coordinates,,WIKI-ST-a323369e334df400
+WIKI-T2-R011,station_name_en_normalized,"Normalize English spelling, case and punctuation",Mohamed Naguib,mohamed naguib
+WIKI-T2-R011,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′43″N 31°14′39″E,"30.04527778, 31.24416667"
+WIKI-T2-R011,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,Sep 1998,1998-09 (month)
+WIKI-T2-R011,station_key,Generate station identifier from names and coordinates,,WIKI-ST-86eab055bc3eb99d
+WIKI-T2-R012,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,العتبة,العتبه
+WIKI-T2-R012,station_name_en_normalized,"Normalize English spelling, case and punctuation",Attaba,attaba
+WIKI-T2-R012,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′9″N 31°14′49″E,"30.0525, 31.24694444"
+WIKI-T2-R012,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Sep 1998,1998-09-01 (day)
+WIKI-T2-R012,station_key,Generate station identifier from names and coordinates,,WIKI-ST-bbc5f903452f0aa6
+WIKI-T2-R013,station_name_en_normalized,"Normalize English spelling, case and punctuation",Al-Shohadaa,al shohadaa
+WIKI-T2-R013,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′43″N 31°14′46″E,"30.06194444, 31.24611111"
+WIKI-T2-R013,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,26 Sep 1987,1987-09-26 (day)
+WIKI-T2-R013,station_key,Generate station identifier from names and coordinates,,WIKI-ST-4f982a2e2068994e
+WIKI-T2-R014,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,مسرة,مسره
+WIKI-T2-R014,station_name_en_normalized,"Normalize English spelling, case and punctuation",Masarra,masarra
+WIKI-T2-R014,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′16″N 31°14′42″E,"30.07111111, 31.245"
+WIKI-T2-R014,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Oct 1996,1996-10-01 (day)
+WIKI-T2-R014,station_key,Generate station identifier from names and coordinates,,WIKI-ST-e5325064d81bb4ba
+WIKI-T2-R015,station_name_en_normalized,"Normalize English spelling, case and punctuation",Road El-Farag,road al farag
+WIKI-T2-R015,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′50″N 31°14′44″E,"30.08055556, 31.24555556"
+WIKI-T2-R015,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Oct 1996,1996-10-01 (day)
+WIKI-T2-R015,station_key,Generate station identifier from names and coordinates,,WIKI-ST-95d6e6830309916e
+WIKI-T2-R016,station_name_en_normalized,"Normalize English spelling, case and punctuation",St. Teresa,st teresa
+WIKI-T2-R016,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′18″N 31°14′44″E,"30.08833333, 31.24555556"
+WIKI-T2-R016,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Oct 1996,1996-10-01 (day)
+WIKI-T2-R016,station_key,Generate station identifier from names and coordinates,,WIKI-ST-405b0da26ffa151b
+WIKI-T2-R017,station_name_en_normalized,"Normalize English spelling, case and punctuation",Khalafawy,khalafawy
+WIKI-T2-R017,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′53″N 31°14′43″E,"30.09805556, 31.24527778"
+WIKI-T2-R017,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Oct 1996,1996-10-01 (day)
+WIKI-T2-R017,station_key,Generate station identifier from names and coordinates,,WIKI-ST-da1f91898a165161
+WIKI-T2-R018,station_name_en_normalized,"Normalize English spelling, case and punctuation",Mezallat,mezallat
+WIKI-T2-R018,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°6′18″N 31°14′48″E,"30.105, 31.24666667"
+WIKI-T2-R018,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Oct 1996,1996-10-01 (day)
+WIKI-T2-R018,station_key,Generate station identifier from names and coordinates,,WIKI-ST-5dd6542b17a7cbad
+WIKI-T2-R019,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,كلية الزراعة,كليه الزراعه
+WIKI-T2-R019,station_name_en_normalized,"Normalize English spelling, case and punctuation",Kolleyyet El-Zeraa,kolleyyet al zeraa
+WIKI-T2-R019,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°6′50″N 31°14′55″E,"30.11388889, 31.24861111"
+WIKI-T2-R019,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Oct 1996,1996-10-01 (day)
+WIKI-T2-R019,station_key,Generate station identifier from names and coordinates,,WIKI-ST-7f63331cec9e40bd
+WIKI-T2-R020,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,شبرا الخيمة,شبرا الخيمه
+WIKI-T2-R020,station_name_en_normalized,"Normalize English spelling, case and punctuation",Shubra El-Kheima,shubra al kheima
+WIKI-T2-R020,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°7′21″N 31°14′41″E,"30.1225, 31.24472222"
+WIKI-T2-R020,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Oct 1996,1996-10-01 (day)
+WIKI-T2-R020,station_key,Generate station identifier from names and coordinates,,WIKI-ST-23d3d631a5a2a6a0
+WIKI-T3-R001,station_name_en_normalized,"Normalize English spelling, case and punctuation",Adly Mansour,adly mansour
+WIKI-T3-R001,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°8′49″N 31°25′17″E,"30.14694444, 31.42138889"
+WIKI-T3-R001,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2020,2020 (year)
+WIKI-T3-R001,station_key,Generate station identifier from names and coordinates,,WIKI-ST-5b6d8c7b7ec3e919
+WIKI-T3-R002,station_name_en_normalized,"Normalize English spelling, case and punctuation",El Haykestep,al haykestep
+WIKI-T3-R002,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°8′38″N 31°24′17″E,"30.14388889, 31.40472222"
+WIKI-T3-R002,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2020,2020 (year)
+WIKI-T3-R002,station_key,Generate station identifier from names and coordinates,,WIKI-ST-0fa84c37ae7aae93
+WIKI-T3-R003,station_name_en_normalized,"Normalize English spelling, case and punctuation",Omar Ibn El-Khattab,omar ibn al khattab
+WIKI-T3-R003,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°8′26″N 31°23′39″E,"30.14055556, 31.39416667"
+WIKI-T3-R003,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2020,2020 (year)
+WIKI-T3-R003,station_key,Generate station identifier from names and coordinates,,WIKI-ST-2f699e14f657ecab
+WIKI-T3-R004,station_name_en_normalized,"Normalize English spelling, case and punctuation",Qobaa,qobaa
+WIKI-T3-R004,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°8′5″N 31°23′2″E,"30.13472222, 31.38388889"
+WIKI-T3-R004,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2020,2020 (year)
+WIKI-T3-R004,station_key,Generate station identifier from names and coordinates,,WIKI-ST-11a1a131ffe5cdc4
+WIKI-T3-R005,station_name_en_normalized,"Normalize English spelling, case and punctuation",Hesham Barakat,hesham barakat
+WIKI-T3-R005,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°7′52″N 31°22′22″E,"30.13111111, 31.37277778"
+WIKI-T3-R005,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2020,2020 (year)
+WIKI-T3-R005,station_key,Generate station identifier from names and coordinates,,WIKI-ST-89d4fc2cb970a15d
+WIKI-T3-R006,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,النزهة,النزهه
+WIKI-T3-R006,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Nozha,al nozha
+WIKI-T3-R006,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°7′42″N 31°21′36″E,"30.12833333, 31.36"
+WIKI-T3-R006,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2020,2020 (year)
+WIKI-T3-R006,station_key,Generate station identifier from names and coordinates,,WIKI-ST-230822921e48d3f8
+WIKI-T3-R007,station_name_en_normalized,"Normalize English spelling, case and punctuation",Nadi El-Shams,nadi al shams
+WIKI-T3-R007,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°7′20″N 31°20′38″E,"30.12222222, 31.34388889"
+WIKI-T3-R007,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2019,2019 (year)
+WIKI-T3-R007,station_key,Generate station identifier from names and coordinates,,WIKI-ST-7acf56e1c25a671e
+WIKI-T3-R008,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,ألف مسكن,الف مسكن
+WIKI-T3-R008,station_name_en_normalized,"Normalize English spelling, case and punctuation",Alf Maskan,alf maskan
+WIKI-T3-R008,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°7′5″N 31°20′23″E,"30.11805556, 31.33972222"
+WIKI-T3-R008,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2019,2019 (year)
+WIKI-T3-R008,station_key,Generate station identifier from names and coordinates,,WIKI-ST-632af30d2e2df4c1
+WIKI-T3-R009,station_name_en_normalized,"Normalize English spelling, case and punctuation",Heliopolis Square,heliopolis square
+WIKI-T3-R009,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°6′29″N 31°20′17″E,"30.10805556, 31.33805556"
+WIKI-T3-R009,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2019,2019 (year)
+WIKI-T3-R009,station_key,Generate station identifier from names and coordinates,,WIKI-ST-50de99b5e0666b53
+WIKI-T3-R010,station_name_en_normalized,"Normalize English spelling, case and punctuation",Haroun,haroun
+WIKI-T3-R010,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°6′4″N 31°19′58″E,"30.10111111, 31.33277778"
+WIKI-T3-R010,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2019,2019 (year)
+WIKI-T3-R010,station_key,Generate station identifier from names and coordinates,,WIKI-ST-c86ada4c9bc7294c
+WIKI-T3-R011,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,الأهرام,الاهرام
+WIKI-T3-R011,station_name_en_normalized,"Normalize English spelling, case and punctuation",Al-Ahram,al ahram
+WIKI-T3-R011,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′29″N 31°19′35″E,"30.09138889, 31.32638889"
+WIKI-T3-R011,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2014,2014 (year)
+WIKI-T3-R011,station_key,Generate station identifier from names and coordinates,,WIKI-ST-421a3f97e518cae0
+WIKI-T3-R012,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,كلية البنات,كليه البنات
+WIKI-T3-R012,station_name_en_normalized,"Normalize English spelling, case and punctuation",Koleyet El-Banat,koleyet al banat
+WIKI-T3-R012,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′1″N 31°19′44″E,"30.08361111, 31.32888889"
+WIKI-T3-R012,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2014,2014 (year)
+WIKI-T3-R012,station_key,Generate station identifier from names and coordinates,,WIKI-ST-402a58160c2f2d48
+WIKI-T3-R013,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,الإستاد,الاستاد
+WIKI-T3-R013,station_name_en_normalized,"Normalize English spelling, case and punctuation",Stadium,stadium
+WIKI-T3-R013,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′23″N 31°19′3″E,"30.07305556, 31.3175"
+WIKI-T3-R013,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2014,2014 (year)
+WIKI-T3-R013,station_key,Generate station identifier from names and coordinates,,WIKI-ST-53333abc31d50915
+WIKI-T3-R014,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,أرض المعارض,ارض المعارض
+WIKI-T3-R014,station_name_en_normalized,"Normalize English spelling, case and punctuation",Fair Zone,fair zone
+WIKI-T3-R014,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′24″N 31°18′4″E,"30.07333333, 31.30111111"
+WIKI-T3-R014,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2014,2014 (year)
+WIKI-T3-R014,station_key,Generate station identifier from names and coordinates,,WIKI-ST-3eacc173d0f6c046
+WIKI-T3-R015,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,العباسية,العباسيه
+WIKI-T3-R015,station_name_en_normalized,"Normalize English spelling, case and punctuation",Abbassia,abbassia
+WIKI-T3-R015,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′11″N 31°16′51″E,"30.06972222, 31.28083333"
+WIKI-T3-R015,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2012,2012 (year)
+WIKI-T3-R015,station_key,Generate station identifier from names and coordinates,,WIKI-ST-296a4faf0ef7497e
+WIKI-T3-R016,station_name_en_normalized,"Normalize English spelling, case and punctuation",Abdou Pasha,abdou pasha
+WIKI-T3-R016,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′53″N 31°16′29″E,"30.06472222, 31.27472222"
+WIKI-T3-R016,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2012,2012 (year)
+WIKI-T3-R016,station_key,Generate station identifier from names and coordinates,,WIKI-ST-bc9aa512bc07329c
+WIKI-T3-R017,station_name_en_normalized,"Normalize English spelling, case and punctuation",El Geish,al geish
+WIKI-T3-R017,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′43″N 31°16′1″E,"30.06194444, 31.26694444"
+WIKI-T3-R017,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2012,2012 (year)
+WIKI-T3-R017,station_key,Generate station identifier from names and coordinates,,WIKI-ST-0260f2c5e8a5c58b
+WIKI-T3-R018,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,باب الشعرية,باب الشعريه
+WIKI-T3-R018,station_name_en_normalized,"Normalize English spelling, case and punctuation",Bab El Shaaria,bab al shaaria
+WIKI-T3-R018,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′14″N 31°15′22″E,"30.05388889, 31.25611111"
+WIKI-T3-R018,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,2012,2012 (year)
+WIKI-T3-R018,station_key,Generate station identifier from names and coordinates,,WIKI-ST-2eece25017ee2da8
+WIKI-T3-R019,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,العتبة,العتبه
+WIKI-T3-R019,station_name_en_normalized,"Normalize English spelling, case and punctuation",Attaba,attaba
+WIKI-T3-R019,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′9″N 31°14′49″E,"30.0525, 31.24694444"
+WIKI-T3-R019,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Sep 1998,1998-09-01 (day)
+WIKI-T3-R019,station_key,Generate station identifier from names and coordinates,,WIKI-ST-bbc5f903452f0aa6
+WIKI-T3-R020,station_name_en_normalized,"Normalize English spelling, case and punctuation",Nasser,nasser
+WIKI-T3-R020,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′13″N 31°14′20″E,"30.05361111, 31.23888889"
+WIKI-T3-R020,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1987,1987 (year)
+WIKI-T3-R020,station_key,Generate station identifier from names and coordinates,,WIKI-ST-8ff98e676e0f5769
+WIKI-T3-R021,station_name_en_normalized,"Normalize English spelling, case and punctuation",Maspero,maspero
+WIKI-T3-R021,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′20″N 31°13′56″E,"30.05555556, 31.23222222"
+WIKI-T3-R021,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,5 Oct 2022,2022-10-05 (day)
+WIKI-T3-R021,station_key,Generate station identifier from names and coordinates,,WIKI-ST-95eec313a4e58e3e
+WIKI-T3-R022,station_name_en_normalized,"Normalize English spelling, case and punctuation",Safaa Hegazy,safaa hegazy
+WIKI-T3-R022,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′45″N 31°13′21″E,"30.0625, 31.2225"
+WIKI-T3-R022,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,5 Oct 2022,2022-10-05 (day)
+WIKI-T3-R022,station_key,Generate station identifier from names and coordinates,,WIKI-ST-49a59f1ae012864a
+WIKI-T3-R023,station_name_en_normalized,"Normalize English spelling, case and punctuation",Kit Kat,kit kat
+WIKI-T3-R023,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′0″N 31°12′47″E,"30.06666667, 31.21305556"
+WIKI-T3-R023,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,5 Oct 2022,2022-10-05 (day)
+WIKI-T3-R023,station_key,Generate station identifier from names and coordinates,,WIKI-ST-e871d8db57b19402
+WIKI-T3-R024,station_name_en_normalized,"Normalize English spelling, case and punctuation",Sudan,sudan
+WIKI-T3-R024,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′11″N 31°12′19″E,"30.06972222, 31.20527778"
+WIKI-T3-R024,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Jan 2024,2024-01-01 (day)
+WIKI-T3-R024,station_key,Generate station identifier from names and coordinates,,WIKI-ST-a38f7935d34d7470
+WIKI-T3-R025,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,إمبابة,امبابه
+WIKI-T3-R025,station_name_en_normalized,"Normalize English spelling, case and punctuation",Imbaba,imbaba
+WIKI-T3-R025,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′33″N 31°12′27″E,"30.07583333, 31.2075"
+WIKI-T3-R025,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Jan 2024,2024-01-01 (day)
+WIKI-T3-R025,station_key,Generate station identifier from names and coordinates,,WIKI-ST-6a460a4129cb06f7
+WIKI-T3-R026,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Bohy,al bohy
+WIKI-T3-R026,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°4′56″N 31°12′38″E,"30.08222222, 31.21055556"
+WIKI-T3-R026,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Jan 2024,2024-01-01 (day)
+WIKI-T3-R026,station_key,Generate station identifier from names and coordinates,,WIKI-ST-075893eb06b10e6b
+WIKI-T3-R027,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,القومية,القوميه
+WIKI-T3-R027,station_name_en_normalized,"Normalize English spelling, case and punctuation",El-Qawmia,al qawmia
+WIKI-T3-R027,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′36″N 31°12′32″E,"30.09333333, 31.20888889"
+WIKI-T3-R027,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Jan 2024,2024-01-01 (day)
+WIKI-T3-R027,station_key,Generate station identifier from names and coordinates,,WIKI-ST-c2d1afe59b4271af
+WIKI-T3-R028,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,الطريق الدائري,الطريق الدايري
+WIKI-T3-R028,station_name_en_normalized,"Normalize English spelling, case and punctuation",Ring Road,ring road
+WIKI-T3-R028,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°5′47″N 31°11′59″E,"30.09638889, 31.19972222"
+WIKI-T3-R028,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Jan 2024,2024-01-01 (day)
+WIKI-T3-R028,station_key,Generate station identifier from names and coordinates,,WIKI-ST-758f06c7a6169f52
+WIKI-T3-R029,station_name_en_normalized,"Normalize English spelling, case and punctuation",Rod al-Farag Corridor,road al farag corridor
+WIKI-T3-R029,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°6′7″N 31°11′3″E,"30.10194444, 31.18416667"
+WIKI-T3-R029,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,1 Jan 2024,2024-01-01 (day)
+WIKI-T3-R029,station_key,Generate station identifier from names and coordinates,,WIKI-ST-abea54e670fa74b4
+WIKI-T3-R030,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,التوفيقية,التوفيقيه
+WIKI-T3-R030,station_name_en_normalized,"Normalize English spelling, case and punctuation",Tawfikia,tawfikia
+WIKI-T3-R030,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′55″N 31°12′9″E,"30.06527778, 31.2025"
+WIKI-T3-R030,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,15 May 2024,2024-05-15 (day)
+WIKI-T3-R030,station_key,Generate station identifier from names and coordinates,,WIKI-ST-ff84f58a25b252c9
+WIKI-T3-R031,station_name_en_normalized,"Normalize English spelling, case and punctuation",Wadi El Nile,wadi al nile
+WIKI-T3-R031,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′30″N 31°12′4″E,"30.05833333, 31.20111111"
+WIKI-T3-R031,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,15 May 2024,2024-05-15 (day)
+WIKI-T3-R031,station_key,Generate station identifier from names and coordinates,,WIKI-ST-fb83110cbed973ab
+WIKI-T3-R032,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,جامعة الدول العربية,جامعه الدول العربيه
+WIKI-T3-R032,station_name_en_normalized,"Normalize English spelling, case and punctuation",Gamat El Dowal,gamat al dowal
+WIKI-T3-R032,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°3′3″N 31°11′59″E,"30.05083333, 31.19972222"
+WIKI-T3-R032,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,15 May 2024,2024-05-15 (day)
+WIKI-T3-R032,station_key,Generate station identifier from names and coordinates,,WIKI-ST-2c85ecae616db6ad
+WIKI-T3-R033,station_name_en_normalized,"Normalize English spelling, case and punctuation",Boulak El Dakrour,boulak al dakrour
+WIKI-T3-R033,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°2′10″N 31°11′47″E,"30.03611111, 31.19638889"
+WIKI-T3-R033,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,15 May 2024,2024-05-15 (day)
+WIKI-T3-R033,station_key,Generate station identifier from names and coordinates,,WIKI-ST-12ceb99907feadbd
+WIKI-T3-R034,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,جامعة القاهرة,جامعه القاهره
+WIKI-T3-R034,station_name_en_normalized,"Normalize English spelling, case and punctuation",Cairo University,cairo university
+WIKI-T3-R034,"latitude,longitude",Convert DMS coordinates to decimal degrees,30°1′34″N 31°12′4″E,"30.02611111, 31.20111111"
+WIKI-T3-R034,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,19 Apr 1999,1999-04-19 (day)
+WIKI-T3-R034,station_key,Generate station identifier from names and coordinates,,WIKI-ST-4d4cb8ac91139f9b

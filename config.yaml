@@ -1,0 +1,56 @@
+project:
+  name: Cairo Public Transport Stations and Lines
+  phase: source preparation
+
+wikipedia:
+  url: https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations
+  timeout: 30
+  request_delay: 1
+  encoding: utf-8-sig
+  lines:
+    - Line 1
+    - Line 2
+    - Line 3
+
+paths:
+  raw_html: data/raw/wikipedia/wikipedia_raw.html
+  manifest: data/raw/MANIFEST.csv
+  extracted_csv: data/interim/wikipedia/wikipedia_stations.csv
+  cleaned_csv: data/interim/wikipedia/wikipedia_cleaned.csv
+  reports: reports/wikipedia
+  log_file: logs/wikipedia_pipeline.log
+
+validation:
+  # Shared approximate geographic screening box.
+  cairo_bbox:
+    lat_min: 29.70
+    lat_max: 30.35
+    lon_min: 30.85
+    lon_max: 32.00
+
+pipeline:
+  mode: offline
+  verify_raw_hash: true
+
+geonames:
+  raw_file: data/raw/geonames/geonames_raw.txt
+  url: https://download.geonames.org/export/dump/EG.zip
+  admin1_codes: ["11", "08", "12"]
+  feature_codes: [MTRO, BUSTN, BUSTP, RSTN, RSTP, TRANT]
+osm:
+  raw_file: data/raw/osm/osm_raw_20261202.json
+  endpoint: https://overpass-api.de/api/interpreter
+  full_timeout_seconds: 210
+  sample_timeout_seconds: 60
+  max_attempts: 3
+  retry_delay_seconds: 30
+
+integration:
+  max_distance_m: 300
+  audit_distance_m: 450
+  auto_fuzzy_max_distance_m: 180
+  auto_name_score: 0.94
+  review_name_score: 0.80
+  ambiguity_margin: 0.06
+  osm_group_radius_m: 120
+  osm_shared_id_radius_m: 160

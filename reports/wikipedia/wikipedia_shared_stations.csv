@@ -1,0 +1,6 @@
+﻿station_key,station_name_en_normalized,station_name_ar,number_of_lines,lines,source_row_ids,latitude,longitude,record_count
+WIKI-ST-4f982a2e2068994e,al shohadaa,الشهداء,2,"Line 1, Line 2","WIKI-T1-R022, WIKI-T2-R013",30.06194444,31.24611111,2
+WIKI-ST-bbc5f903452f0aa6,attaba,العتبة,2,"Line 2, Line 3","WIKI-T2-R012, WIKI-T3-R019",30.0525,31.24694444,2
+WIKI-ST-4d4cb8ac91139f9b,cairo university,جامعة القاهرة,2,"Line 2, Line 3","WIKI-T2-R006, WIKI-T3-R034",30.02611111,31.20111111,2
+WIKI-ST-8ff98e676e0f5769,nasser,جمال عبدالناصر,2,"Line 1, Line 3","WIKI-T1-R020, WIKI-T3-R020",30.05361111,31.23888889,2
+WIKI-ST-a323369e334df400,sadat,السادات,2,"Line 1, Line 2","WIKI-T1-R019, WIKI-T2-R010",30.04444444,31.23555556,2

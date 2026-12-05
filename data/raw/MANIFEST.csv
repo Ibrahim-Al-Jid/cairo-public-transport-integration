@@ -1,0 +1,4 @@
+﻿file,source_url,retrieved_at_utc,sha256,rows,notes
+geonames/geonames_raw.txt,https://download.geonames.org/export/dump/EG.zip,,0b4c57e4ed8cbd372b5b6763265b34aab854ddd05ae5ed46ba3df2efd727c4b0,35030,EG.txt archive member. Collection date reported as 2026-12-03; exact UTC retrieval time unavailable. HTTP Last-Modified reported as 2026-12-03T02:50:31Z.
+osm/osm_raw_20261202.json,https://overpass-api.de/api/interpreter,2026-12-02T16:53:38Z,0ee4e4b3a747812ecf8cd376af571613cfbdfc45b9b3059ea54bd2d55e0ba2b6,4088,Unmodified API response; retrieval time estimated from original file modification time. OSM database timestamp: 2026-12-02T16:52:01Z
+wikipedia/wikipedia_raw.html,https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations,2026-12-04T19:10:51.832126+00:00,a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f,89,Original HTML snapshot. Retrieval time estimated from file modification time.

@@ -1,0 +1,7 @@
+left_source,left_entity_id,right_source,right_entity_id,decision,evidence
+Wikipedia,WIKI-ST-2c85ecae616db6ad,OSM,node_11923472283,accept,OSM explicitly tags a subway station and cites the same Wikipedia station title. Arabic short name and Latin spelling are close and the source points are within 14 m.
+Wikipedia,WIKI-ST-405b0da26ffa151b,OSM,node_316634831,accept,OSM explicitly tags a subway station and its Arabic spelling differs from Wikipedia by a local spelling variant. The points are within 15 m. Both labels are independently supported by the GeoNames metro record.
+Wikipedia,WIKI-ST-a323369e334df400,GeoNames,7922584,accept,GeoNames uses the general rail-stop code RSTP. Its original aliases include Sadat and the same Arabic station name as the Wikipedia interchange. The points are within 33 m.
+OSM,node_316633428,GeoNames,7922584,accept,OSM explicitly tags the Sadat subway station. GeoNames supplies matching Arabic and Latin aliases at a point within 75 m. The same GeoNames record also directly matches the Wikipedia interchange.
+Wikipedia,WIKI-ST-a323369e334df400,OSM,node_316633428,accept,Wikipedia lists the Sadat interchange. OSM identifies an explicitly tagged subway station with the same Arabic and Latin names within 58 m. The competing OSM stop_position is a separate source feature and stays in review.
+Wikipedia,WIKI-ST-50de99b5e0666b53,OSM,node_7153613353,accept,The saved Wikipedia row named Heliopolis Square links to Heliopolis station. OSM explicitly tags Heliopolis as subway and the points are within 17 m.

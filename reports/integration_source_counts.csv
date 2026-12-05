@@ -1,0 +1,4 @@
+﻿source,input_rows,source_entities,crosswalk_rows,matched_entities,source_only_entities
+Wikipedia,89,84,89,79,5
+OSM,4075,2676,4075,79,2597
+GeoNames,69,69,69,32,37

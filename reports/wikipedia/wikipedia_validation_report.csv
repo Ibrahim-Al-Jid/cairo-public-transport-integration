@@ -1,0 +1,22 @@
+﻿check,status,failing_rows
+Raw HTML integrity,PASSED,0
+Manifest source and record count,PASSED,0
+Extracted CSV schema,PASSED,0
+Cleaned CSV schema,PASSED,0
+Extracted rows match HTML,PASSED,0
+All source rows preserved,PASSED,0
+Extracted values match original HTML,PASSED,0
+Unique and preserved source record IDs,PASSED,0
+Station names available,PASSED,0
+Cleaned names match source names,PASSED,0
+Correct Arabic and English normalization,PASSED,0
+Valid line names,PASSED,0
+Line counts match original HTML,PASSED,0
+Station order and provenance preserved,PASSED,0
+Original dates and locations preserved,PASSED,0
+Valid opening dates and precision,PASSED,0
+DMS conversion verified against HTML,PASSED,0
+Coordinates within Greater Cairo bounding box,PASSED,0
+No same-line duplicate station names,PASSED,0
+Unique station-line combinations,PASSED,0
+Valid and consistent station keys,PASSED,0

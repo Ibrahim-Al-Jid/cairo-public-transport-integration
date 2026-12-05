@@ -1,0 +1,7 @@
+﻿line_id,mode,station_count,osm_route_relation_count,coverage_status
+Line 1,subway,48,2,linked
+Line 2,subway,24,2,linked
+Line 3,subway,41,4,linked
+bus:ref:990,bus,0,1,insufficient_source_links
+monorail:name:minimetro,monorail,4,2,linked
+monorail:name:خط مونوريل شرق النيل,monorail,22,2,linked

@@ -1,0 +1,22 @@
+﻿Check,Result
+Raw checksum matches reviewed snapshot,Passed
+Raw elements accounted for,Passed
+Unique station IDs,Passed
+Unique route IDs,Passed
+Valid station links,Passed
+Valid route links,Passed
+All line IDs linked,Passed
+Link table has one row per station record and line,Passed
+Every retained line has at least two physical stations,Passed
+Flagged lines are absent from provisional summaries,Passed
+Every Target Transport record has a name,Passed
+All candidates assigned physical group,Passed
+osm_stations.csv round-trip shape,Passed
+osm_routes.csv round-trip shape,Passed
+osm_station_routes.csv round-trip shape,Passed
+osm_physical_station_lines.csv round-trip shape,Passed
+osm_line_summary.csv round-trip shape,Passed
+osm_duplicate_review.csv round-trip shape,Passed
+osm_rejected.csv round-trip shape,Passed
+osm_unresolved_members.csv round-trip shape,Passed
+osm_shared_view.csv round-trip shape,Passed

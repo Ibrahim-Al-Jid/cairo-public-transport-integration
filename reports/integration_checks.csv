@@ -1,0 +1,15 @@
+﻿check,passed
+All input station/line rows traceable exactly once,True
+Station IDs are unique,True
+Every trace row references a station,True
+Station source counts reconcile,True
+At most one entity per source per station,True
+Each accepted link joins one station under 300 m,True
+Accepted links meet name and compatibility rules,True
+Recorded acceptances provide evidence and meet review limits,True
+All reported source-line memberships retained,True
+No line evidence row duplicated,True
+Station-line composite key is unique,True
+Bridge foreign keys are present,True
+Bridge is exactly the distinct source evidence,True
+All representative coordinates in the team box,True

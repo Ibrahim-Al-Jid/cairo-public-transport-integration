@@ -1,0 +1,90 @@
+﻿source,source_record_id,name_ar,name_en,name_ar_normalized,name_en_normalized,line,lat,lon,match_key,review_flag,station_key,opening_date,opening_date_precision,coordinate_status
+Wikipedia,WIKI-T1-R001,حلوان,Helwan,حلوان,helwan,Line 1,29.84888889,31.33416667,Line 1|حلوان,,WIKI-ST-28c19cd8be3ed3aa,1987,year,Valid
+Wikipedia,WIKI-T1-R002,عين حلوان,Ain Helwan,عين حلوان,ain helwan,Line 1,29.86277778,31.325,Line 1|عين حلوان,,WIKI-ST-c11981ab9394d852,1987,year,Valid
+Wikipedia,WIKI-T1-R003,جامعة العاصمة,Capital University metro station,جامعه العاصمه,capital university,Line 1,29.86888889,31.32027778,Line 1|جامعه العاصمه,,WIKI-ST-8c74aeefe62fffec,2002,year,Valid
+Wikipedia,WIKI-T1-R004,وادي حوف,Wadi Hof,وادي حوف,wadi hof,Line 1,29.87944444,31.31333333,Line 1|وادي حوف,,WIKI-ST-a9beccac30471a7f,1995,year,Valid
+Wikipedia,WIKI-T1-R005,حدائق حلوان,Hadayek Helwan,حدايق حلوان,hadayek helwan,Line 1,29.89722222,31.30416667,Line 1|حدايق حلوان,,WIKI-ST-f28cf5b184280247,1997,year,Valid
+Wikipedia,WIKI-T1-R006,المعصرة,El-Maasara,المعصره,al maasara,Line 1,29.90611111,31.29972222,Line 1|المعصره,,WIKI-ST-536fd1da0d3503e7,1987-09-26,day,Valid
+Wikipedia,WIKI-T1-R007,طرة الأسمنت,Tora El-Asmant,طره الاسمنت,tora al asmant,Line 1,29.92583333,31.28777778,Line 1|طره الاسمنت,,WIKI-ST-b4db8c1148601a82,1987,year,Valid
+Wikipedia,WIKI-T1-R008,كوتسيكا,Kozzika,كوتسيكا,kozzika,Line 1,29.93611111,31.28166667,Line 1|كوتسيكا,,WIKI-ST-2edd9b885a55f684,1993,year,Valid
+Wikipedia,WIKI-T1-R009,طرة البلد,Tora El-Balad,طره البلد,tora al balad,Line 1,29.94638889,31.27361111,Line 1|طره البلد,,WIKI-ST-c6935c7a1911c3bc,1987,year,Valid
+Wikipedia,WIKI-T1-R010,ثكنات المعادي,Sakanat El-Maadi,ثكنات المعادي,sakanat al maadi,Line 1,29.95277778,31.26333333,Line 1|ثكنات المعادي,,WIKI-ST-5f8895491723948b,1992,year,Valid
+Wikipedia,WIKI-T1-R011,المعادي,Maadi,المعادي,maadi,Line 1,29.95972222,31.25805556,Line 1|المعادي,,WIKI-ST-d9b70f63764b9b80,1995,year,Valid
+Wikipedia,WIKI-T1-R012,حدائق المعادي,Hadayek El-Maadi,حدايق المعادي,hadayek al maadi,Line 1,29.97,31.25055556,Line 1|حدايق المعادي,,WIKI-ST-a63cbd2df68c5bf5,1992,year,Valid
+Wikipedia,WIKI-T1-R013,دار السلام,Dar El-Salam,دار السلام,dar al salam,Line 1,29.98194444,31.24222222,Line 1|دار السلام,,WIKI-ST-be0b14b00b84dadb,1988,year,Valid
+Wikipedia,WIKI-T1-R014,الزهراء,El-Zahraa',الزهراء,al zahraa,Line 1,29.99527778,31.23166667,Line 1|الزهراء,,WIKI-ST-62ad046b6e797cfc,1997,year,Valid
+Wikipedia,WIKI-T1-R015,مار جرجس,Mar Girgis,مار جرجس,mar girgis,Line 1,30.00583333,31.22944444,Line 1|مار جرجس,,WIKI-ST-f63d3fb386b6b7cd,1992,year,Valid
+Wikipedia,WIKI-T1-R016,الملك الصالح,El-Malek El-Saleh,الملك الصالح,al malek al saleh,Line 1,30.01694444,31.23083333,Line 1|الملك الصالح,,WIKI-ST-997a45e7207a7ffe,1995,year,Valid
+Wikipedia,WIKI-T1-R017,السيدة زينب,Al-Sayeda Zeinab,السيده زينب,al sayeda zeinab,Line 1,30.02916667,31.23527778,Line 1|السيده زينب,,WIKI-ST-b44c563e7c01e8f5,1987,year,Valid
+Wikipedia,WIKI-T1-R018,سعد زغلول,Saad Zaghloul,سعد زغلول,saad zaghloul,Line 1,30.03666667,31.23805556,Line 1|سعد زغلول,,WIKI-ST-1da835dbaac2df88,1987,year,Valid
+Wikipedia,WIKI-T1-R019,السادات,Sadat,السادات,sadat,Line 1,30.04444444,31.23555556,Line 1|السادات,,WIKI-ST-a323369e334df400,1987-09-26,day,Valid
+Wikipedia,WIKI-T1-R020,جمال عبدالناصر,Nasser,جمال عبدالناصر,nasser,Line 1,30.05361111,31.23888889,Line 1|جمال عبدالناصر,,WIKI-ST-8ff98e676e0f5769,1987,year,Valid
+Wikipedia,WIKI-T1-R021,عرابي,Orabi,عرابي,orabi,Line 1,30.0575,31.2425,Line 1|عرابي,,WIKI-ST-b85fef703f343103,1987,year,Valid
+Wikipedia,WIKI-T1-R022,الشهداء,Al-Shohadaa,الشهداء,al shohadaa,Line 1,30.06194444,31.24611111,Line 1|الشهداء,,WIKI-ST-4f982a2e2068994e,1987-09-26,day,Valid
+Wikipedia,WIKI-T1-R023,غمرة,Ghamra,غمره,ghamra,Line 1,30.06888889,31.26472222,Line 1|غمره,,WIKI-ST-e32b32ac0766b0a6,1989,year,Valid
+Wikipedia,WIKI-T1-R024,الدمرداش,El-Demerdash,الدمرداش,al demerdash,Line 1,30.07722222,31.27777778,Line 1|الدمرداش,,WIKI-ST-2a7ac8e399c6e37e,1989-04,month,Valid
+Wikipedia,WIKI-T1-R025,منشية الصدر,Manshiet El-Sadr,منشيه الصدر,manshiet al sadr,Line 1,30.08222222,31.28777778,Line 1|منشيه الصدر,,WIKI-ST-e815a28b3bc1f0b8,1989,year,Valid
+Wikipedia,WIKI-T1-R026,كوبري القبة,Kobri El-Qobba,كوبري القبه,kobri al qobba,Line 1,30.08694444,31.29388889,Line 1|كوبري القبه,,WIKI-ST-13520393f4a0129b,1989,year,Valid
+Wikipedia,WIKI-T1-R027,حمامات القبة,Hammamat El-Qobba,حمامات القبه,hammamat al qobba,Line 1,30.09027778,31.29805556,Line 1|حمامات القبه,,WIKI-ST-8175c4f63a5460d7,1989,year,Valid
+Wikipedia,WIKI-T1-R028,ساراي القبة,Saray El-Qobba,ساراي القبه,saray al qobba,Line 1,30.09805556,31.30472222,Line 1|ساراي القبه,,WIKI-ST-5e3ec6586ec7d101,1989,year,Valid
+Wikipedia,WIKI-T1-R029,حدائق الزيتون,Hadayeq El-Zaitoun,حدايق الزيتون,hadayeq al zaitoun,Line 1,30.10527778,31.31,Line 1|حدايق الزيتون,,WIKI-ST-6a5c6b4de9cde38c,1989,year,Valid
+Wikipedia,WIKI-T1-R030,حلمية الزيتون,Helmeyet El-Zaitoun,حلميه الزيتون,helmeyet al zaitoun,Line 1,30.11444444,31.31388889,Line 1|حلميه الزيتون,,WIKI-ST-8d03eca9a028fbb8,1989,year,Valid
+Wikipedia,WIKI-T1-R031,المطرية,El-Matareyya,المطريه,al matareyya,Line 1,30.12138889,31.31388889,Line 1|المطريه,,WIKI-ST-74292f971df44938,1989,year,Valid
+Wikipedia,WIKI-T1-R032,عين شمس,Ain Shams,عين شمس,ain shams,Line 1,30.13111111,31.31916667,Line 1|عين شمس,,WIKI-ST-066a734a1ef4cf6e,1989,year,Valid
+Wikipedia,WIKI-T1-R033,عزبة النخل,Ezbet El-Nakhl,عزبه النخل,ezbet al nakhl,Line 1,30.13916667,31.32444444,Line 1|عزبه النخل,,WIKI-ST-acdbdd66665cdf2b,1989,year,Valid
+Wikipedia,WIKI-T1-R034,المرج,El-Marg,المرج,al marg,Line 1,30.15222222,31.33555556,Line 1|المرج,,WIKI-ST-e06672214a9d90fa,1989-04-05,day,Valid
+Wikipedia,WIKI-T1-R035,المرج الجديدة,New El-Marg,المرج الجديده,new al marg,Line 1,30.16333333,31.33833333,Line 1|المرج الجديده,,WIKI-ST-bcdd345a5424c1ef,1999,year,Valid
+Wikipedia,WIKI-T2-R001,المنيب,El-Mounib,المنيب,al mounib,Line 2,29.98138889,31.21194444,Line 2|المنيب,,WIKI-ST-0eff7408d023472d,2005-01-17,day,Valid
+Wikipedia,WIKI-T2-R002,ساقية مكي,Sakiat Mekky,ساقيه مكي,sakiat mekky,Line 2,29.99555556,31.20861111,Line 2|ساقيه مكي,,WIKI-ST-6208b78580bb5522,2005-01-17,day,Valid
+Wikipedia,WIKI-T2-R003,أم المصريين,Omm El-Masryeen,ام المصريين,omm al masryeen,Line 2,30.00527778,31.20805556,Line 2|ام المصريين,,WIKI-ST-accb7491cba64765,2000-10-08,day,Valid
+Wikipedia,WIKI-T2-R004,الجيزة,Giza station,الجيزه,giza,Line 2,30.01055556,31.20694444,Line 2|الجيزه,,WIKI-ST-e78dc6f274fed3de,2000-10-08,day,Valid
+Wikipedia,WIKI-T2-R005,فيصل,Faisal,فيصل,faisal,Line 2,30.01722222,31.20388889,Line 2|فيصل,,WIKI-ST-52a54b32161fe8ab,2000-10-08,day,Valid
+Wikipedia,WIKI-T2-R006,جامعة القاهرة,Cairo University,جامعه القاهره,cairo university,Line 2,30.02611111,31.20111111,Line 2|جامعه القاهره,,WIKI-ST-4d4cb8ac91139f9b,1999-04-19,day,Valid
+Wikipedia,WIKI-T2-R007,البحوث,El Bohoth,البحوث,al bohoth,Line 2,30.03583333,31.20027778,Line 2|البحوث,,WIKI-ST-73405b7607b4d168,1999-04-19,day,Valid
+Wikipedia,WIKI-T2-R008,الدقي,Dokki,الدقي,dokki,Line 2,30.03833333,31.21194444,Line 2|الدقي,,WIKI-ST-43fce54c3eb2663e,1999-04-19,day,Valid
+Wikipedia,WIKI-T2-R009,الأوبرا,Opera,الاوبرا,opera,Line 2,30.04194444,31.22527778,Line 2|الاوبرا,,WIKI-ST-25598d54f0c62d97,1999-04-19,day,Valid
+Wikipedia,WIKI-T2-R010,السادات,Sadat,السادات,sadat,Line 2,30.04444444,31.23555556,Line 2|السادات,,WIKI-ST-a323369e334df400,1987-09-26,day,Valid
+Wikipedia,WIKI-T2-R011,محمد نجيب,Mohamed Naguib,محمد نجيب,mohamed naguib,Line 2,30.04527778,31.24416667,Line 2|محمد نجيب,,WIKI-ST-86eab055bc3eb99d,1998-09,month,Valid
+Wikipedia,WIKI-T2-R012,العتبة,Attaba,العتبه,attaba,Line 2,30.0525,31.24694444,Line 2|العتبه,,WIKI-ST-bbc5f903452f0aa6,1998-09-01,day,Valid
+Wikipedia,WIKI-T2-R013,الشهداء,Al-Shohadaa,الشهداء,al shohadaa,Line 2,30.06194444,31.24611111,Line 2|الشهداء,,WIKI-ST-4f982a2e2068994e,1987-09-26,day,Valid
+Wikipedia,WIKI-T2-R014,مسرة,Masarra,مسره,masarra,Line 2,30.07111111,31.245,Line 2|مسره,,WIKI-ST-e5325064d81bb4ba,1996-10-01,day,Valid
+Wikipedia,WIKI-T2-R015,روض الفرج,Road El-Farag,روض الفرج,road al farag,Line 2,30.08055556,31.24555556,Line 2|روض الفرج,,WIKI-ST-95d6e6830309916e,1996-10-01,day,Valid
+Wikipedia,WIKI-T2-R016,سانتا تريزا,St. Teresa,سانتا تريزا,st teresa,Line 2,30.08833333,31.24555556,Line 2|سانتا تريزا,,WIKI-ST-405b0da26ffa151b,1996-10-01,day,Valid
+Wikipedia,WIKI-T2-R017,الخلفاوي,Khalafawy,الخلفاوي,khalafawy,Line 2,30.09805556,31.24527778,Line 2|الخلفاوي,,WIKI-ST-da1f91898a165161,1996-10-01,day,Valid
+Wikipedia,WIKI-T2-R018,المظلات,Mezallat,المظلات,mezallat,Line 2,30.105,31.24666667,Line 2|المظلات,,WIKI-ST-5dd6542b17a7cbad,1996-10-01,day,Valid
+Wikipedia,WIKI-T2-R019,كلية الزراعة,Kolleyyet El-Zeraa,كليه الزراعه,kolleyyet al zeraa,Line 2,30.11388889,31.24861111,Line 2|كليه الزراعه,,WIKI-ST-7f63331cec9e40bd,1996-10-01,day,Valid
+Wikipedia,WIKI-T2-R020,شبرا الخيمة,Shubra El-Kheima,شبرا الخيمه,shubra al kheima,Line 2,30.1225,31.24472222,Line 2|شبرا الخيمه,,WIKI-ST-23d3d631a5a2a6a0,1996-10-01,day,Valid
+Wikipedia,WIKI-T3-R001,عدلي منصور,Adly Mansour,عدلي منصور,adly mansour,Line 3,30.14694444,31.42138889,Line 3|عدلي منصور,,WIKI-ST-5b6d8c7b7ec3e919,2020,year,Valid
+Wikipedia,WIKI-T3-R002,الهايكستب,El Haykestep,الهايكستب,al haykestep,Line 3,30.14388889,31.40472222,Line 3|الهايكستب,,WIKI-ST-0fa84c37ae7aae93,2020,year,Valid
+Wikipedia,WIKI-T3-R003,عمر بن الخطاب,Omar Ibn El-Khattab,عمر بن الخطاب,omar ibn al khattab,Line 3,30.14055556,31.39416667,Line 3|عمر بن الخطاب,,WIKI-ST-2f699e14f657ecab,2020,year,Valid
+Wikipedia,WIKI-T3-R004,قباء,Qobaa,قباء,qobaa,Line 3,30.13472222,31.38388889,Line 3|قباء,,WIKI-ST-11a1a131ffe5cdc4,2020,year,Valid
+Wikipedia,WIKI-T3-R005,هشام بركات,Hesham Barakat,هشام بركات,hesham barakat,Line 3,30.13111111,31.37277778,Line 3|هشام بركات,,WIKI-ST-89d4fc2cb970a15d,2020,year,Valid
+Wikipedia,WIKI-T3-R006,النزهة,El-Nozha,النزهه,al nozha,Line 3,30.12833333,31.36,Line 3|النزهه,,WIKI-ST-230822921e48d3f8,2020,year,Valid
+Wikipedia,WIKI-T3-R007,نادي الشمس,Nadi El-Shams,نادي الشمس,nadi al shams,Line 3,30.12222222,31.34388889,Line 3|نادي الشمس,,WIKI-ST-7acf56e1c25a671e,2019,year,Valid
+Wikipedia,WIKI-T3-R008,ألف مسكن,Alf Maskan,الف مسكن,alf maskan,Line 3,30.11805556,31.33972222,Line 3|الف مسكن,,WIKI-ST-632af30d2e2df4c1,2019,year,Valid
+Wikipedia,WIKI-T3-R009,ميدان هليوبوليس,Heliopolis Square,ميدان هليوبوليس,heliopolis square,Line 3,30.10805556,31.33805556,Line 3|ميدان هليوبوليس,,WIKI-ST-50de99b5e0666b53,2019,year,Valid
+Wikipedia,WIKI-T3-R010,هارون,Haroun,هارون,haroun,Line 3,30.10111111,31.33277778,Line 3|هارون,,WIKI-ST-c86ada4c9bc7294c,2019,year,Valid
+Wikipedia,WIKI-T3-R011,الأهرام,Al-Ahram,الاهرام,al ahram,Line 3,30.09138889,31.32638889,Line 3|الاهرام,,WIKI-ST-421a3f97e518cae0,2014,year,Valid
+Wikipedia,WIKI-T3-R012,كلية البنات,Koleyet El-Banat,كليه البنات,koleyet al banat,Line 3,30.08361111,31.32888889,Line 3|كليه البنات,,WIKI-ST-402a58160c2f2d48,2014,year,Valid
+Wikipedia,WIKI-T3-R013,الإستاد,Stadium,الاستاد,stadium,Line 3,30.07305556,31.3175,Line 3|الاستاد,,WIKI-ST-53333abc31d50915,2014,year,Valid
+Wikipedia,WIKI-T3-R014,أرض المعارض,Fair Zone,ارض المعارض,fair zone,Line 3,30.07333333,31.30111111,Line 3|ارض المعارض,,WIKI-ST-3eacc173d0f6c046,2014,year,Valid
+Wikipedia,WIKI-T3-R015,العباسية,Abbassia,العباسيه,abbassia,Line 3,30.06972222,31.28083333,Line 3|العباسيه,,WIKI-ST-296a4faf0ef7497e,2012,year,Valid
+Wikipedia,WIKI-T3-R016,عبده باشا,Abdou Pasha,عبده باشا,abdou pasha,Line 3,30.06472222,31.27472222,Line 3|عبده باشا,,WIKI-ST-bc9aa512bc07329c,2012,year,Valid
+Wikipedia,WIKI-T3-R017,الجيش,El Geish,الجيش,al geish,Line 3,30.06194444,31.26694444,Line 3|الجيش,,WIKI-ST-0260f2c5e8a5c58b,2012,year,Valid
+Wikipedia,WIKI-T3-R018,باب الشعرية,Bab El Shaaria,باب الشعريه,bab al shaaria,Line 3,30.05388889,31.25611111,Line 3|باب الشعريه,,WIKI-ST-2eece25017ee2da8,2012,year,Valid
+Wikipedia,WIKI-T3-R019,العتبة,Attaba,العتبه,attaba,Line 3,30.0525,31.24694444,Line 3|العتبه,,WIKI-ST-bbc5f903452f0aa6,1998-09-01,day,Valid
+Wikipedia,WIKI-T3-R020,جمال عبدالناصر,Nasser,جمال عبدالناصر,nasser,Line 3,30.05361111,31.23888889,Line 3|جمال عبدالناصر,,WIKI-ST-8ff98e676e0f5769,1987,year,Valid
+Wikipedia,WIKI-T3-R021,ماسبيرو,Maspero,ماسبيرو,maspero,Line 3,30.05555556,31.23222222,Line 3|ماسبيرو,,WIKI-ST-95eec313a4e58e3e,2022-10-05,day,Valid
+Wikipedia,WIKI-T3-R022,صفاء حجازي,Safaa Hegazy,صفاء حجازي,safaa hegazy,Line 3,30.0625,31.2225,Line 3|صفاء حجازي,,WIKI-ST-49a59f1ae012864a,2022-10-05,day,Valid
+Wikipedia,WIKI-T3-R023,الكيت كات,Kit Kat,الكيت كات,kit kat,Line 3,30.06666667,31.21305556,Line 3|الكيت كات,,WIKI-ST-e871d8db57b19402,2022-10-05,day,Valid
+Wikipedia,WIKI-T3-R024,السودان,Sudan,السودان,sudan,Line 3,30.06972222,31.20527778,Line 3|السودان,,WIKI-ST-a38f7935d34d7470,2024-01-01,day,Valid
+Wikipedia,WIKI-T3-R025,إمبابة,Imbaba,امبابه,imbaba,Line 3,30.07583333,31.2075,Line 3|امبابه,,WIKI-ST-6a460a4129cb06f7,2024-01-01,day,Valid
+Wikipedia,WIKI-T3-R026,البوهي,El-Bohy,البوهي,al bohy,Line 3,30.08222222,31.21055556,Line 3|البوهي,,WIKI-ST-075893eb06b10e6b,2024-01-01,day,Valid
+Wikipedia,WIKI-T3-R027,القومية,El-Qawmia,القوميه,al qawmia,Line 3,30.09333333,31.20888889,Line 3|القوميه,,WIKI-ST-c2d1afe59b4271af,2024-01-01,day,Valid
+Wikipedia,WIKI-T3-R028,الطريق الدائري,Ring Road,الطريق الدايري,ring road,Line 3,30.09638889,31.19972222,Line 3|الطريق الدايري,,WIKI-ST-758f06c7a6169f52,2024-01-01,day,Valid
+Wikipedia,WIKI-T3-R029,محور روض الفرج,Rod al-Farag Corridor,محور روض الفرج,road al farag corridor,Line 3,30.10194444,31.18416667,Line 3|محور روض الفرج,,WIKI-ST-abea54e670fa74b4,2024-01-01,day,Valid
+Wikipedia,WIKI-T3-R030,التوفيقية,Tawfikia,التوفيقيه,tawfikia,Line 3,30.06527778,31.2025,Line 3|التوفيقيه,,WIKI-ST-ff84f58a25b252c9,2024-05-15,day,Valid
+Wikipedia,WIKI-T3-R031,وادي النيل,Wadi El Nile,وادي النيل,wadi al nile,Line 3,30.05833333,31.20111111,Line 3|وادي النيل,,WIKI-ST-fb83110cbed973ab,2024-05-15,day,Valid
+Wikipedia,WIKI-T3-R032,جامعة الدول العربية,Gamat El Dowal,جامعه الدول العربيه,gamat al dowal,Line 3,30.05083333,31.19972222,Line 3|جامعه الدول العربيه,,WIKI-ST-2c85ecae616db6ad,2024-05-15,day,Valid
+Wikipedia,WIKI-T3-R033,بولاق الدكرور,Boulak El Dakrour,بولاق الدكرور,boulak al dakrour,Line 3,30.03611111,31.19638889,Line 3|بولاق الدكرور,,WIKI-ST-12ceb99907feadbd,2024-05-15,day,Valid
+Wikipedia,WIKI-T3-R034,جامعة القاهرة,Cairo University,جامعه القاهره,cairo university,Line 3,30.02611111,31.20111111,Line 3|جامعه القاهره,,WIKI-ST-4d4cb8ac91139f9b,1999-04-19,day,Valid

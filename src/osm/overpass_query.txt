@@ -1,0 +1,16 @@
+[out:json][timeout:180][bbox:29.75,30.85,30.35,32.00];
+
+(
+  nwr["railway"~"^(station|halt)$"];
+  nwr["station"~"^(subway|monorail)$"];
+  nwr["highway"="bus_stop"];
+  nwr["amenity"="bus_station"];
+
+  nwr["public_transport"="station"];
+  nwr["public_transport"="platform"];
+  nwr["public_transport"="stop_position"];
+
+  relation["type"="route"]["route"~"^(subway|monorail|bus)$"];
+);
+
+out body center;

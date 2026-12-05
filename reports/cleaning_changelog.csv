@@ -1,0 +1,13 @@
+﻿source,step,column,rule,rows_affected,before_example,after_example
+GeoNames,scope filter,geonameid,coordinates_outside_bbox_or_invalid,4,"raw line 1317, ID 347259",retained in exclusion ledger
+GeoNames,scope filter,geonameid,feature_class_or_code_out_of_scope,34750,"raw line 1, ID 82877",retained in exclusion ledger
+GeoNames,scope filter,geonameid,governorate_out_of_scope,207,"raw line 204, ID 346137",retained in exclusion ledger
+GeoNames,name extraction,name_ar,Use the first source spelling containing an Arabic letter,47,primary and alternate names,Arabic-script candidate
+OSM,handoff,source_record_id,Export candidates with original IDs and explicit lines,4075,91 grouped metro entries in the supplied shared view,4075 source rows
+OSM,route preservation,route_id,Keep routes lacking stop/platform memberships and record the coverage gap,1,bus relation 214280 excluded from route CSV,relation_214280 in route CSV and flag ledger
+Wikipedia,initial processing,station_name_en,Remove reference markers and extra whitespace,4,Mar Girgis[a],Mar Girgis
+Wikipedia,initial processing,station_name_en_normalized,"Normalize English spelling, case and punctuation",89,Helwan,helwan
+Wikipedia,initial processing,"latitude,longitude",Convert DMS coordinates to decimal degrees,89,29°50′56″N 31°20′3″E,"29.84888889, 31.33416667"
+Wikipedia,initial processing,"opening_date,opening_date_precision",Derive ISO opening date and preserve source precision,89,1987,1987 (year)
+Wikipedia,initial processing,station_key,Generate station identifier from names and coordinates,89,,WIKI-ST-28c19cd8be3ed3aa
+Wikipedia,initial processing,station_name_ar_normalized,Normalize Arabic letters and remove diacritics,41,جامعة العاصمة,جامعه العاصمه

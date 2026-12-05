@@ -1,0 +1,6 @@
+﻿line_id,route_type,Route_Relations,Linked_OSM_Records,Physical_Groups
+monorail:name:minimetro,monorail,2,4,4
+monorail:name:خط مونوريل شرق النيل,monorail,2,44,22
+subway:ref:1,subway,2,77,37
+subway:ref:2,subway,2,40,20
+subway:ref:3,subway,4,68,34

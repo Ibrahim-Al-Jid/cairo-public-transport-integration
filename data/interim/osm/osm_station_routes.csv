@@ -1,0 +1,234 @@
+﻿station_id,line_id,route_type,route_ref,direction,route_ids,member_roles,membership_records,physical_station_group
+node_10099279467,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00018
+node_10099279469,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00018
+node_10099279471,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00019
+node_10099279483,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00020
+node_10099279486,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00021
+node_1097799466,monorail:name:minimetro,monorail,,TB1 → TB2 & TB3; TB2 & TB3 → TB1,relation_11728293; relation_11728294,stop,2,PHY_00127
+node_1131555201,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_00159
+node_11495591794,subway:ref:3,subway,3,عدلى منصور → العتبة,relation_2063304,stop_exit_only,1,PHY_00163
+node_11495591821,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_7686561,stop,1,PHY_00216
+node_11495591840,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_7686561,stop,1,PHY_00217
+node_11495591843,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_7686561,stop,1,PHY_00218
+node_11495591856,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_7686561,stop,1,PHY_00219
+node_11495611080,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_7686561,stop,1,PHY_00220
+node_11923457958,subway:ref:3,subway,3,عدلى منصور → جامعة القاهرة,relation_17625746,stop,1,PHY_00273
+node_11923457959,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744,stop,1,PHY_00273
+node_11923472281,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744,stop,1,PHY_00274
+node_11923472282,subway:ref:3,subway,3,عدلى منصور → جامعة القاهرة,relation_17625746,stop,1,PHY_00274
+node_11923472302,subway:ref:3,subway,3,عدلى منصور → جامعة القاهرة,relation_17625746,stop,1,PHY_00275
+node_11923472312,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744,stop,1,PHY_00275
+node_11926706152,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744,stop,1,PHY_00286
+node_11926706153,subway:ref:3,subway,3,عدلى منصور → جامعة القاهرة,relation_17625746,stop,1,PHY_00286
+node_11926766472,subway:ref:3,subway,3,عدلى منصور → جامعة القاهرة,relation_17625746,stop,1,PHY_00287
+node_11926766473,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744,stop,1,PHY_00287
+node_12204326294,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00305
+node_12204326295,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00305
+node_12204487645,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00306
+node_12204679331,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00307
+node_12204679423,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00308
+node_12204707225,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00309
+node_12204707792,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00310
+node_12204707793,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00310
+node_12204710521,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00311
+node_12204710522,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00311
+node_12204760499,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00312
+node_12204760500,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00312
+node_12204780997,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00313
+node_12204780998,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00313
+node_12204802780,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00314
+node_12204802781,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00314
+node_12204816177,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00315
+node_12204816178,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00315
+node_12206658462,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00324
+node_12206658463,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00324
+node_12206666397,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00325
+node_12206666398,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00325
+node_12206697336,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00326
+node_12206732996,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00327
+node_12206732997,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00327
+node_12206733004,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00328
+node_12206733005,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00328
+node_12206759934,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00326
+node_12206762833,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00329
+node_12206762834,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00329
+node_12206826987,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00331
+node_12206826988,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00331
+node_12206833925,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00332
+node_12206833926,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00332
+node_12206848818,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00333
+node_12206848819,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00333
+node_12206899290,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00334
+node_1235803722,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00351
+node_1235803723,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00352
+node_1235803732,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00353
+node_1235803733,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00354
+node_13691445046,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: New Capital → Stadium,relation_20384125,stop,1,PHY_00477
+node_13691445047,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00477
+node_1640389016,monorail:name:minimetro,monorail,,TB1 → TB2 & TB3; TB2 & TB3 → TB1,relation_11728293; relation_11728294,stop,2,PHY_00786
+node_1641694429,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_00787
+node_1641694433,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_00788
+node_1642286403,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00791
+node_1642383282,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00793
+node_1654760266,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00795
+node_1654760303,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00796
+node_1654764997,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00797
+node_2208367177,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00905
+node_2208367184,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00906
+node_2400937187,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_00929
+node_2460595904,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00933
+node_316388031,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01034
+node_316388053,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01035
+node_316631596,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01041
+node_316631600,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01042
+node_316632489,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_00286
+node_316634827,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_00903
+node_316637584,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01053
+node_316637586,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00723
+node_316637588,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01054
+node_316638393,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01055
+node_316638531,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01056
+node_316638638,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01059
+node_316639686,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01060
+node_316641712,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00018
+node_316642043,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01061
+node_316642888,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01062
+node_316643067,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01063
+node_316643069,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01064
+node_316643073,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01065
+node_316643077,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01066
+node_316643099,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01068
+node_316643111,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01069
+node_316643120,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01070
+node_316643127,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01071
+node_317755256,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01102
+node_3755981998,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01052
+node_3759917281,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01042
+node_493207780,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01309
+node_4978060958,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_00787
+node_4978060972,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_00903
+node_4978060976,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01050
+node_4978060979,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01049
+node_4978060988,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01048
+node_4978062099,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01054
+node_4978062181,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00018
+node_4979331190,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00793
+node_4979331196,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01062
+node_4979331198,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01063
+node_4979331199,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01064
+node_4979331202,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01065
+node_4979331206,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01066
+node_4979331216,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01068
+node_4979331217,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00791
+node_4979331220,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01069
+node_4979331528,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01070
+node_4979331537,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01071
+node_4979414356,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01102
+node_4979414360,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01046
+node_4979416433,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01043
+node_4979483234,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00351
+node_4979483237,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00352
+node_4979483239,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00353
+node_4979483242,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00354
+node_4979483255,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00796
+node_4979511765,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00795
+node_4979511774,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00797
+node_4979511781,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00929
+node_5194246943,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01058
+node_5194246944,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01058
+node_5194246948,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01035
+node_5194246949,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01309
+node_5194295698,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01365
+node_5194295699,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01365
+node_5194295700,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01365
+node_5194295701,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01365
+node_5194295704,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01047
+node_5194295705,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01047
+node_5194348150,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01102
+node_5194348151,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01102
+node_5287067161,monorail:name:minimetro,monorail,,TB1 → TB2 & TB3; TB2 & TB3 → TB1,relation_11728293; relation_11728294,stop,2,PHY_01384
+node_5344953907,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01055
+node_5344953910,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01053
+node_5344953912,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01052
+node_5344953917,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01057
+node_5344953918,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01057
+node_5348846063,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00905
+node_5348846064,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01034
+node_5348846065,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00906
+node_5348846066,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00894
+node_5348846067,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00894
+node_5348846069,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01056
+node_5349031071,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01067
+node_5349031072,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01067
+node_5349031079,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01061
+node_5349031082,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01047
+node_5349031083,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01047
+node_5349031084,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01391
+node_5349031085,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01391
+node_5349031089,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01060
+node_5349031091,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_00933
+node_5349031094,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_00723
+node_5349031095,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01059
+node_5353485468,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,stop,1,PHY_01393
+node_5353485469,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,stop,1,PHY_01393
+node_5355860835,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_00159
+node_5355866946,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01044
+node_5355866947,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01044
+node_6288254841,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01051
+node_7153641095,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01936
+node_7302135245,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01937
+node_7302135246,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01937
+node_7302135247,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01936
+node_7302135248,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01939
+node_7302135249,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01939
+node_7308408910,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01938
+node_7308408911,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01938
+node_7559190648,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01971
+node_7559190660,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01972
+node_7559190666,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01973
+node_7559190674,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01974
+node_7559190677,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01975
+node_7559205785,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_01976
+node_7926259258,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01975
+node_7926259279,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01976
+node_7984340766,monorail:name:minimetro,monorail,,TB1 → TB2 & TB3; TB2 & TB3 → TB1,relation_11728293; relation_11728294,stop,2,PHY_02053
+node_8153781067,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00334
+node_8153887878,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00309
+node_8153887919,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00307
+node_8153887924,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00308
+node_9076234476,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01974
+node_9076234491,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01973
+node_9076234501,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01972
+node_9076255925,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_17625744; relation_7686561,stop,2,PHY_01971
+node_9076904698,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_02118
+node_9076904699,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_02118
+node_9076904700,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01043
+node_9076904701,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01041
+node_9076904702,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_00286
+node_9076904709,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01045
+node_9076904710,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01045
+node_9076904711,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01046
+node_9076939018,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01153
+node_9076939019,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01153
+node_9076939028,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01048
+node_9076939029,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01049
+node_9076939031,subway:ref:2,subway,2,المنيب → شبرا الخيمة,relation_421706,stop,1,PHY_01050
+node_9076939045,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_01051
+node_9076939068,subway:ref:2,subway,2,شبرا الخيمة → المنيب,relation_7927231,stop,1,PHY_00788
+node_9077161247,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00019
+node_9077161277,subway:ref:3,subway,3,عدلى منصور → العتبة,relation_2063304,stop,1,PHY_00220
+node_9077189570,subway:ref:3,subway,3,عدلى منصور → العتبة,relation_2063304,stop,1,PHY_00218
+node_9077189581,subway:ref:3,subway,3,عدلى منصور → العتبة,relation_2063304,stop,1,PHY_00219
+node_9077189601,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00020
+node_9077189602,subway:ref:3,subway,3,عدلى منصور → العتبة; عدلى منصور → جامعة القاهرة,relation_17625746; relation_2063304,stop,2,PHY_00021
+node_9077274203,subway:ref:3,subway,3,عدلى منصور → العتبة,relation_2063304,stop,1,PHY_00216
+node_9077372453,subway:ref:3,subway,3,العتبة → عدلى منصور,relation_7686561,stop_entry_only,1,PHY_00163
+node_9077391794,subway:ref:3,subway,3,عدلى منصور → العتبة,relation_2063304,stop,1,PHY_00217
+node_9887149546,monorail:name:خط مونوريل شرق النيل,monorail,,East Nile line: Stadium → New Capital,relation_13186211,stop,1,PHY_00306
+way_1552795656,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,platform,1,PHY_01053
+way_1552795657,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,platform,1,PHY_01053
+way_1560033345,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,platform,1,PHY_02236
+way_1560033346,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,platform,1,PHY_00723
+way_1560043132,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,platform,1,PHY_01058
+way_210646844,subway:ref:1,subway,1,المرج الجديدة → حلوان,relation_2826217,platform,1,PHY_02241
+way_210646845,subway:ref:1,subway,1,حلوان → المرج الجديدة,relation_421705,platform,1,PHY_02241

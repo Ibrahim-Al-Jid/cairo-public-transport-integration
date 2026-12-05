@@ -1,0 +1,14 @@
+﻿route_id,line_id,integration_line_id,route_type
+relation_214280,bus:ref:990,bus:ref:990,bus
+relation_421705,subway:ref:1,Line 1,subway
+relation_421706,subway:ref:2,Line 2,subway
+relation_2063304,subway:ref:3,Line 3,subway
+relation_2826217,subway:ref:1,Line 1,subway
+relation_7686561,subway:ref:3,Line 3,subway
+relation_7927231,subway:ref:2,Line 2,subway
+relation_11728293,monorail:name:minimetro,monorail:name:minimetro,monorail
+relation_11728294,monorail:name:minimetro,monorail:name:minimetro,monorail
+relation_13186211,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail
+relation_17625744,subway:ref:3,Line 3,subway
+relation_17625746,subway:ref:3,Line 3,subway
+relation_20384125,monorail:name:خط مونوريل شرق النيل,monorail:name:خط مونوريل شرق النيل,monorail

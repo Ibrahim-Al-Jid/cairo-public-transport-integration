@@ -1,0 +1,7 @@
+timestamp_utc,source_url,event,status,http_status,file_size_bytes,sha256,message
+2026-12-04T22:01:30.409935+00:00,https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations,cache,SUCCESS,,332419,a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f,Existing raw HTML verified. No HTTP request performed.
+2026-12-04T22:01:30.516835+00:00,https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations,extraction,SUCCESS,,332419,a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f,Extracted 89 records and 10 columns.
+2026-12-04T22:33:32.604988+00:00,https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations,cache,SUCCESS,,332419,a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f,Existing raw HTML verified. No HTTP request performed.
+2026-12-04T22:33:32.914154+00:00,https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations,extraction,SUCCESS,,332419,a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f,Extracted 89 records and 10 columns.
+2026-12-04T22:35:16.259242+00:00,https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations,cache,SUCCESS,,332419,a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f,Existing raw HTML verified. No HTTP request performed.
+2026-12-04T22:35:16.511883+00:00,https://en.wikipedia.org/wiki/List_of_Cairo_Metro_stations,extraction,SUCCESS,,332419,a54e781c8e81bac1558fe236bbedd8bbbfbd419eb2284b9f4805dae45982941f,Extracted 89 records and 10 columns.
